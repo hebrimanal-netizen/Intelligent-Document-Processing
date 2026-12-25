@@ -1,0 +1,90 @@
+{
+  "document_type": "unknown",
+  "source_name": "blank_document.pdf",
+  "extracted_text": "",
+  "extracted_data": {},
+  "document_analysis": {
+    "model": null,
+    "status": "not_run",
+    "detail": "LayoutLM and Donut were not executed.",
+    "layoutlm": {
+      "status": "unavailable",
+      "executed": false,
+      "reason": "transformers is not installed; weights are absent; download is not authorized: a HEAD request on 2026-12-07 reported Content-Length 453093832 for microsoft/layoutlm-base-uncased pytorch_model.bin, which is above 50 MB, so the file was not downloaded; free RAM is 1.49 GB, under 1.5 GB, so a transformer model was not started; Installed torch build is 2.13.0+cpu. No CUDA wheel is installed and no NVIDIA GPU run was started.",
+      "command": "pip install transformers\nhuggingface-cli download microsoft/layoutlm-base-uncased --local-dir F:\\idp-models\\layoutlm",
+      "weights_dir": null,
+      "ram": {
+        "free_bytes": 1599729664,
+        "total_bytes": 16802689024,
+        "free_gb": 1.49,
+        "total_gb": 15.65
+      },
+      "torch": "2.13.0+cpu",
+      "model_id": "microsoft/layoutlm-base-uncased"
+    },
+    "donut": {
+      "status": "unavailable",
+      "executed": false,
+      "reason": "transformers is not installed; weights are absent; download is not authorized: a HEAD request on 2026-12-07 reported Content-Length 809168699 for naver-clova-ix/donut-base pytorch_model.bin, which is above 50 MB, so the file was not downloaded; free RAM is 1.49 GB, under 1.5 GB, so a transformer model was not started; Installed torch build is 2.13.0+cpu. No CUDA wheel is installed and no NVIDIA GPU run was started.",
+      "command": "pip install transformers\nhuggingface-cli download naver-clova-ix/donut-base --local-dir F:\\idp-models\\donut",
+      "weights_dir": null,
+      "ram": {
+        "free_bytes": 1598693376,
+        "total_bytes": 16802689024,
+        "free_gb": 1.49,
+        "total_gb": 15.65
+      },
+      "torch": "2.13.0+cpu",
+      "model_id": "naver-clova-ix/donut-base"
+    }
+  },
+  "processing_status": "failed",
+  "errors": [
+    "OCR returned no readable text.",
+    "OCR produced no usable text. Extraction was not started. This is not a local-model failure."
+  ],
+  "ocr": {
+    "engine": "easyocr",
+    "page_count": 1,
+    "full_text": "",
+    "pages": [
+      {
+        "page_number": 1,
+        "width": 1272,
+        "height": 1800,
+        "lines": [],
+        "text": "",
+        "mean_confidence": null
+      }
+    ],
+    "errors": [
+      "OCR returned no readable text."
+    ]
+  },
+  "raw_llm_output": null,
+  "classification": {
+    "source": "not_run",
+    "model": null,
+    "document_type": null,
+    "raw_llm_output": null
+  },
+  "field_evidence": {},
+  "unexecuted_components": [
+    {
+      "name": "paddleocr",
+      "status": "unavailable",
+      "executed": false,
+      "detail": "PaddleOCR is not installed. The interface is ready and no text was generated."
+    },
+    {
+      "name": "tesseract",
+      "status": "unavailable",
+      "executed": false,
+      "detail": "Tesseract binary was not found on PATH or in the usual Windows install paths. The binary was not installed and the engine was not executed."
+    }
+  ],
+  "ocr_comparison": {
+    "status": "not_run",
+    "detail": "PaddleOCR and Tesseract were not executed, so no engine comparison was produced."
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "document_type": "contract",
+  "source_name": "generated_contract.pdf",
+  "extracted_text": "PROJECT-GENERATED FIXTURE\nNOT A PUBLIC DATASET\nCONTRACT\nContract title: Service Agreement\nParties: ACME SA\nParties: Northwind Ltd\nContract reference: CTR-2026-14\nStart date: 2026-01-01\nEnd date: 2026-12-31\nthirty\ndays notice:\nEither party may end the agreement with",
+  "extracted_data": {
+    "contract_title": "Service Agreement",
+    "parties": [
+      "ACME SA",
+      "Northwind Ltd"
+    ],
+    "contract_reference": "CTR-2026-14",
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "important_information": "thirty days notice:"
+  },
+  "document_analysis": {
+    "model": null,
+    "status": "not_run",
+    "detail": "LayoutLM and Donut were not executed.",
+    "layoutlm": {
+      "status": "unavailable",
+      "executed": false,
+      "reason": "transformers is not installed; weights are absent; download is not authorized: a HEAD request on 2026-12-07 reported Content-Length 453093832 for microsoft/layoutlm-base-uncased pytorch_model.bin, which is above 50 MB, so the file was not downloaded; Installed torch build is 2.13.0+cpu. No CUDA wheel is installed and no NVIDIA GPU run was started.",
+      "command": "pip install transformers\nhuggingface-cli download microsoft/layoutlm-base-uncased --local-dir F:\\idp-models\\layoutlm",
+      "weights_dir": null,
+      "ram": {
+        "free_bytes": 2741489664,
+        "total_bytes": 16802689024,
+        "free_gb": 2.55,
+        "total_gb": 15.65
+      },
+      "torch": "2.13.0+cpu",
+      "model_id": "microsoft/layoutlm-base-uncased"
+    },
+    "donut": {
+      "status": "unavailable",
+      "executed": false,
+      "reason": "transformers is not installed; weights are absent; download is not authorized: a HEAD request on 2026-12-07 reported Content-Length 809168699 for naver-clova-ix/donut-base pytorch_model.bin, which is above 50 MB, so the file was not downloaded; Installed torch build is 2.13.0+cpu. No CUDA wheel is installed and no NVIDIA GPU run was started.",
+      "command": "pip install transformers\nhuggingface-cli download naver-clova-ix/donut-base --local-dir F:\\idp-models\\donut",
+      "weights_dir": null,
+      "ram": {
+        "free_bytes": 2747445248,
+        "total_bytes": 16802689024,
+        "free_gb": 2.56,
+        "total_gb": 15.65
+      },
+      "torch": "2.13.0+cpu",
+      "model_id": "naver-clova-ix/donut-base"
+    }
+  },
+  "processing_status": "partial",
+  "errors": [],
+  "ocr": {
+    "engine": "easyocr",
+    "page_count": 1,
+    "full_text": "PROJECT-GENERATED FIXTURE\nNOT A PUBLIC DATASET\nCONTRACT\nContract title: Service Agreement\nParties: ACME SA\nParties: Northwind Ltd\nContract reference: CTR-2026-14\nStart date: 2026-01-01\nEnd date: 2026-12-31\nthirty\ndays notice:\nEither party may end the agreement with",
+    "pages": [
+      {
+        "page_number": 1,
+        "width": 1272,
+        "height": 1800,
+        "lines": [
+          {
+            "text": "PROJECT-GENERATED FIXTURE",
+            "confidence": 0.8918197073612532,
+            "bbox": [
+              [
+                100.0,
+                112.0
+              ],
+              [
+                849.0,
+                112.0
+              ],
+              [
+                849.0,
+                164.0
+              ],
+              [
+                100.0,
+                164.0
+              ]
+            ]
+          },
+          {
+            "text": "NOT A PUBLIC DATASET",
+            "confidence": 0.7639237234268514,
+            "bbox": [
+              [
+                100.0,
+                187.0
+              ],
+              [
+                662.0,
+                187.0
+              ],
+              [
+                662.0,
+                240.0
+              ],
+              [
+                100.0,
+                240.0
+              ]
+            ]
+          },
+          {
+            "text": "CONTRACT",
+            "confidence": 0.9998990140388172,
+            "bbox": [
+              [
+                100.0,
+                263.0
+              ],
+              [
+                367.0,
+                263.0
+              ],
+              [
+                367.0,
+                315.0
+              ],
+              [
+                100.0,
+                315.0
+              ]
+            ]
+          },
+          {
+            "text": "Contract title: Service Agreement",
+            "confidence": 0.9729922033909146,
+            "bbox": [
+              [
+                99.0,
+                354.0
+              ],
+              [
+                611.0,
+                354.0
+              ],
+              [
+                611.0,
+                398.0
+              ],
+              [
+                99.0,
+                398.0
+              ]
+            ]
+          },
+          {
+            "text": "Parties: ACME SA",
+            "confidence": 0.7581189277023374,
+            "bbox": [
+              [
+                101.0,
+                431.0
+              ],
+              [
+                385.0,
+                431.0
+              ],
+              [
+                385.0,
+                469.0
+              ],
+              [
+                101.0,
+                469.0
+              ]
+            ]
+          },
+          {
+            "text": "Parties: Northwind Ltd",
+            "confidence": 0.9584183465529261,
+            "bbox": [
+              [
+                101.0,
+                509.0
+              ],
+              [
+                443.0,
+                509.0
+              ],
+              [
+                443.0,
+                547.0
+              ],
+              [
+                101.0,
+                547.0
+              ]
+            ]
+          },
+          {
+            "text": "Contract reference: CTR-2026-14",
+            "confidence": 0.9275030631729515,
+            "bbox": [
+              [
+                101.0,
+                585.0
+              ],
+              [
+                617.0,
+                585.0
+              ],
+              [
+                617.0,
+                623.0
+              ],
+              [
+                101.0,
+                623.0
+              ]
+            ]
+          },
+          {
+            "text": "Start date: 2026-01-01",
+            "confidence": 0.6351309760760391,
+            "bbox": [
+              [
+                98.0,
+                660.0
+              ],
+              [
+                445.0,
+                660.0
+              ],
+              [
+                445.0,
+                702.0
+              ],
+              [
+                98.0,
+                702.0
+              ]
+            ]
+          },
+          {
+            "text": "End date: 2026-12-31",
+            "confidence": 0.8057455522721827,
+            "bbox": [
+              [
+                101.0,
+                739.0
+              ],
+              [
+                435.0,
+                739.0
+              ],
+              [
+                435.0,
+                777.0
+              ],
+              [
+                101.0,
+                777.0
+              ]
+            ]
+          },
+          {
+            "text": "thirty",
+            "confidence": 0.9999703617051902,
+            "bbox": [
+              [
+                723.8918944820551,
+                808.1243357210427
+              ],
+              [
+                810.7653646266729,
+                820.4862959421157
+              ],
+              [
+                804.1081055179449,
+                861.8756642789573
+              ],
+              [
+                716.2346353733271,
+                850.5137040578843
+              ]
+            ]
+          },
+          {
+            "text": "days notice:",
+            "confidence": 0.6923621658802704,
+            "bbox": [
+              [
+                802.0,
+                812.0
+              ],
+              [
+                994.0,
+                812.0
+              ],
+              [
+                994.0,
+                862.0
+              ],
+              [
+                802.0,
+                862.0
+              ]
+            ]
+          },
+          {
+            "text": "Either party may end the agreement with",
+            "confidence": 0.8087437580838316,
+            "bbox": [
+              [
+                100.0,
+                813.0
+              ],
+              [
+                722.0,
+                813.0
+              ],
+              [
+                722.0,
+                861.0
+              ],
+              [
+                100.0,
+                861.0
+              ]
+            ]
+          }
+        ],
+        "text": "PROJECT-GENERATED FIXTURE\nNOT A PUBLIC DATASET\nCONTRACT\nContract title: Service Agreement\nParties: ACME SA\nParties: Northwind Ltd\nContract reference: CTR-2026-14\nStart date: 2026-01-01\nEnd date: 2026-12-31\nthirty\ndays notice:\nEither party may end the agreement with",
+        "mean_confidence": 0.8512189833052971
+      }
+    ],
+    "errors": []
+  },
+  "raw_llm_output": "{\n  \"contract_title\": \"Service Agreement\",\n  \"parties\": [\n    \"ACME SA\",\n    \"Northwind Ltd\"\n  ],\n  \"contract_reference\": \"CTR-2026-14\",\n  \"start_date\": \"2026-01-01\",\n  \"end_date\": \"2026-12-31\",\n  \"important_information\": \"thirty days notice:\"\n}",
+  "classification": {
+    "source": "qwen2.5:1.5b",
+    "model": "qwen2.5:1.5b",
+    "document_type": "contract",
+    "raw_llm_output": "{\"document_type\": \"contract\"}",
+    "final_document_type": "contract"
+  },
+  "field_evidence": {
+    "contract_title": "PUBLIC DATASET CONTRACT Contract title: Service Agreement Parties: ACME SA Parties: Northwind Ltd",
+    "parties": "tract title: Service Agreement Parties: ACME SA Parties: Northwind Ltd Contract referen | ice Agreement Parties: ACME SA Parties: Northwind Ltd Contract reference: CTR-2026-14 Start d",
+    "contract_reference": "ties: Northwind Ltd Contract reference: CTR-2026-14 Start date: 2026-01-01 End date: 2026-1",
+    "start_date": "ract reference: CTR-2026-14 Start date: 2026-01-01 End date: 2026-12-31 thirty days notice",
+    "end_date": "026-14 Start date: 2026-01-01 End date: 2026-12-31 thirty days notice: Either party may en"
+  },
+  "unexecuted_components": [
+    {
+      "name": "paddleocr",
+      "status": "unavailable",
+      "executed": false,
+      "detail": "PaddleOCR is not installed. The interface is ready and no text was generated."
+    },
+    {
+      "name": "tesseract",
+      "status": "unavailable",
+      "executed": false,
+      "detail": "Tesseract binary was not found on PATH or in the usual Windows install paths. The binary was not installed and the engine was not executed."
+    }
+  ],
+  "ocr_comparison": {
+    "status": "not_run",
+    "detail": "PaddleOCR and Tesseract were not executed, so no engine comparison was produced."
+  }
+}

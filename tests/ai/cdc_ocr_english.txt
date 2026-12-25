@@ -1,0 +1,640 @@
+ECOLE MAROCAINE DER
+SCIENCES DE LINGENIEUR
+Membre d&
+UNIVERSITIES
+HONORIS UNITED
+EMSI
+CAHIER DES CHARGES
+Intelligent Document
+Processing
+Business Automation
+extraction
+par
+et Deep Learning;
+OCR
+automatique de documents par
+Plateforme de lecture
+automatique
+declenchement de workflows
+LLM local
+et
+par
+Presenter
+HEBRI Manal
+SIARI Oumaima
+Document de reterence du projet
+Novembre 2026
+
+Intelligent Document Processing
+Canicr des charges
+Busincs: Automation
+Sommaire
+1. Presentation generale
+1.1 Intitule du projet
+1.2 Description du projet_
+1.3 Synthese
+2. Contexte du projet
+3. Problematique
+Objectif general
+5. Objectifs specifiques
+6. Perimetre du projet
+Inclus dans le perimetre
+6.2 Documents concernes
+6.3 Hors perimetre
+Besoins fonctionnels
+8. Besoins non fonctionnels
+9. Description du fonctionnement global
+10. Architecture technique
+Hd dddd
+10 1 Composants
+11. Description et role des technologies
+12
+Contraintes du projet
+13. Tests et validation
+14. Livrables attendus
+15. Criteres dacceptation
+Ct
+16. Conclusion
+10
+Page 2
+Cahicr
+chargcs
+dos
+Documcnt dc rcicrcncc
+
+Intelligent Document Processing
+Canicr des charges
+Busincs: Automation
+1. Presentation generale
+1.1 Intitule du projet
+Intelligent Document Processing
+Business Automation
+1.2 Description du projet
+Le projet consiste a developper une plateforme capable de lire automatiquement les documents
+Learning Un LLM local extrait les informations importantes. les structure
+grace
+Deep
+4 IOCR et au
+exploitables. Le systeme declenche ensuite des workflows automatiques
+et les transforme en donnees
+pour valider, classer, archiver OU signaler les documents
+1.3 Synthese
+Element
+Description
+Factures
+formulaires et documents #Jministratifs
+sous diffcrents
+contrats
+Documents conccrncs
+formats
+OCR et Decp Learing
+Lecture ct analyse
+Extraction ct structuration
+LLM Iocal
+archvage et signalement
+Automatisation
+Workflows automatiques de validation;
+classement
+PaddleOCR EasyOCR Tesseract, LayoutUM, Donut; Llama
+Qwen; Mistral via
+Technologies proposees
+Celery.
+PostgreSCL MongoDB Streamlit ou React
+Ollama, Python, FastAPI n8n,
+Contexte du projet
+2.
+Les entreprises recoivent quotidiennement des factures, des contrats, des formulaires et des
+documcnts administratifs sous diffcrents formats
+Le traitement manucl dc ces documents prend du temps ct pcut entraincr des crreurs de saisic
+Le projet rcpond
+a ccttc situation
+proposant unc platcformc qui automatise Ia Iccturc des
+cn
+le   declenchement
+documents,  |extraction
+de leurs  informations   importantes
+des  traitements
+et
+assocics
+Page 3
+Cahicr
+chargcs
+dos
+Documcnt dc rcicrcncc
+
+Intelligent Document Processing
+Canicr des charges
+Busincs: Automation
+3. Problematique
+Comment lire automatiquement des documents recus SOus differents formats, en extraire les
+informations importantes SOus forme de donnees exploitables, puis declencher des workflows
+automatiques de validation, de classement, d'archivage ou de signalement, afin deviter le
+temps et les erreurs de saisie propres au traitement manuel ?
+4. Objectif general
+grace
+Developper une plateforme capable de lire automatiquement les documents
+a IOCR et au
+Deep Learning; d'en extraire, structurer et transformer
+les informations importantes
+en donnccs
+exploitables au moyen dun LLM Iocal, puis de declencher des workflows automatiques pour valider.
+classcr, archivcr ou signalcr Ics documents
+5. Objectifs specifiques
+Objectif specifique
+Technologies proposces
+Rcfa
+grace
+OS-1
+rOCR
+PaddleOCR EasyOCR Tesseract
+Lire automatiquement les documents
+Decp Learning
+gracc
+Analyser les documents
+LayoutLM, Donut
+0S-2
+Ju
+grace
+Llama, Qwen; Mistral via Ollama
+0S-3
+Extrarre les informations Importantes
+un LLM Iocal
+OS-4
+Structurer les informations extraites
+LM local
+LLM Iocal, PostgreSQL, MongoDB
+Transformer les informations en donnees exploitables
+OS-5
+Celery
+Declencher des workflows automatiques
+0S-6
+n8n,
+Celery
+0S-7
+Valider ,
+classer, archiver OU signaler les documents
+n8n;
+6. Perimetre du projet
+Inclus dans le perimetre
+6.
+La lecture automatique de documents recus sous differents formats, par OCR
+L'analyse des documents par Deep Learning
+exploitables des informations
+L'extraction, Ia structuration et Ia transformation en donnees
+importantes: par un LLM Iocal.
+Page
+Cahicr des cnargcs
+Documcnt dc rcicrcncc
+
+Intelligent Document Processing
+Canicr des charges
+Busincs: Automation
+Le declenchement de workflows automatiques
+La validation; le classement Varchivage ou le signalement des documents.
+6.2 Documents concernes
+Type de document
+Factures
+Contrats
+Formulaires
+Documents administratits
+6.3 Hors perimetre
+ne figure pas dans la description du projet est exclue du perimetre
+Toute fonctionnalite
+qui
+Le
+projet ne remplace aucune des technologies proposces et n'en ajoute aucune
+Besoins fonctionnels
+7
+Description
+Ref:
+Besoin fonctionnei
+Prise en charge de ditterents
+platetorme traite des factures,
+formulaires e: Cocuments
+contats
+BF-01
+administratifs recus sous differents formats
+formats
+grace
+systeme lit automatiquement le contenu des documents
+Le
+Lecture par OCR
+BF-02
+TOCR
+Deep Learning:
+grace
+Analyse par Decp Learning
+Le systeme analyse les documents
+BF-03
+au
+Un LLM Iocal extrait les informations importantes Ces documents
+Extraction
+par LLM Iocal
+BF.04
+Structuration
+BF-05
+Le LLM Iocal structure
+les
+intonmations extraites
+Donnees exploitables
+Les informations extraites sont transformees en donnees exploitables
+BF-06
+Le systeme decenche ensuite des workflows automatiques
+BF-07
+Declenchement des workilows
+BF-08
+Validation
+Les workflows permettent de valider
+Icz
+documents
+Les workflows permettent Ce classer les Cocuments
+BF-09
+Classemient
+Archivage
+Les workflows permettent d'archiver les documents
+BF.10
+Signalement
+workflows permettent de signaler
+BF-11
+les
+Les
+documents
+Page 5
+Cahicr des chargcs
+Documcnt dc rcicrcncc
+
+Intelligent Document Processing
+Canicr des charges
+Busincs: Automation
+Les regles precises de validation, de classement et de signalement ne sont pas fournics par Ia description du
+elles ne sont donc pas presentees Ici comme des exigences
+projet
+Besoins non fonctionnels
+8.
+Les besoins ci-dessous decoulent directement du contexte et des technologies proposees
+Aucune
+valeur chiffree (delai, taux, volume) n'etant fournie, aucune n'est imposee
+Categorie
+Exigence
+Ref:
+L'extraction des informations est realisee par un LLM local
+BNF-01
+Execution locale
+Le traitement automatique vise
+limiter les erreurs de saisie propres au
+BNF-02
+Fiabilite des donnees
+traltement manucl
+recuire le temps passe du traitement
+Le traitement automatique vise
+BNF-03
+Emicacite
+manucl des documents
+plateforme prend en charge des documents recus sous differents
+La
+Compatibilite
+BNF-04
+tormats
+Les etapes de lecture
+decision $ enchainent automatiquement
+BNF-05
+Automatisation
+platetorme repose sur les technologies proposees,
+Contormite
+sans ajout ni
+La
+BNF.06
+technologique
+remplacement
+Page 6
+Cahicr
+chargcs
+dos
+Documcnt dc rcicrcncc
+
+Intelligent Document Processing
+Canicr des charges
+Busincs: Automation
+9. Description du fonctionnement global
+de Ia plateforme suit scpt etapes, de la lecture du
+Lc fonctionncment
+Ia decision
+document
+automatique le concerant
+Lecture automatique
+PaddleOcr
+Easyocr
+Tesseraci
+OCR des documens
+des
+Analyse
+documents
+LayouilM
+Donul
+Deep Learrung
+Extraction des informations
+Vistal via Ollama
+Llama
+Qwcn
+Inormatons mponantes
+Structuration
+LLM Iocal
+Organtsaton es mofmabons exuares
+Transtormation en donnees exploitables
+PostqreSQL * Mongodb
+LLM local
+Donnte$ uuhsabe$
+Declenchement des workflows
+Celery
+nen
+Wotkllon$ a omalques
+Decision automatique
+Celery
+n8n1
+Archiver . Signalef
+Valdef
+Classe(
+Figure 1 - Processus de traitement documentairc
+Etape
+Designation
+Description
+Lecture automatique
+Les documents sont lus par OCR
+Les documents sont analyses grace du Decp Learning:
+Analyse
+Extraction
+Un LLM local extrait
+informations importantes
+Ics
+Structuration
+Lc LLM Iocal structure lcs informations extraites
+Les informations structurees deviennent des donnees exploitables
+Transformation
+Declenchement
+Le systeme declenche des workflows automatiques.
+Decision
+Les documents sont valides, classes, archives ou signales
+Page
+Cahicr
+chargcs
+dos
+Documcnt dc rcicrcncc
+
+Intelligent Document Processing
+Canicr des charges
+Busincs: Automation
+10. Architecture technique
+L'architecture est organiscc cn couches
+unc intcrfacc utilisatcur, un backend
+rclic |enscmblc
+qui
+Cautomatisation, lintelligence documentaire
+des composants; ainsi que trois groupes de composants
+et les bases de donnces
+CouchE PRESentaTiON
+Frontend
+Streamlit Ou React
+COuchE Applicative
+Backend
+Python
+FastAPI
+BaSES DE DONNEES
+AutomaTION
+Intelligence DOCUMENTAiRE
+OcR
+Paedcoca
+EOSVOCR
+Tessetact
+Workllows automatiques
+Donnees exploitables
+Document Ai
+Posty #SQL
+LayoulM
+68n
+Donut
+Celery
+MongoDe
+LLM Iocal
+Un
+OtUn
+Vnwalvu OLinu
+Figure 2
+Architecture technique de la plateforme
+10.1 Composants
+Technologies proposees
+Couche
+Fonction
+plateforme
+Frontend
+Streamlit ou React
+Intertace utilisateur de Ia
+Coordination des composants de Ia
+Python FastAPI
+Backend
+plateforme
+PaddleOCR; EaSyOCR, Tesseract LayoutLM
+Lecture, analyse, extraction, structuration
+Intelligence
+Donut Llama, Qwen, Mistral via Ollama
+documentaire
+c: transformation des informations
+Declenchement c: execution des
+Celery
+n8n
+Automation
+workflows automatiques
+PostgreSQL, MongoDB
+Conservation des donnees
+Bases de donnec:
+Page 8
+Cahicr
+cnargcs
+dos
+Documcnt dc rcicrcncc
+
+Intelligent Document Processing
+Canicr des charges
+Busincs: Automation
+La repartition detaillee des donnees entre PostgreSQL et MongoDB, ainsi que le choix entre Streamlit et React, relevent
+de la conception detaillee
+Ia descnption du projet ne les fixe pos
+11. Description et role des technologies
+Les technolgies ci-dessous sont celles proposees pour le projet. Elles constituent Ia liste de reference
+aucune n'est supprimee, remplacee ou completee:
+Technologies proposees
+Role dans le projet
+Domaine
+OCR
+PaddleOCR EasyOCR Tesseract
+Lecture automatique du contenu dts documents
+Analyse des documents par Deep Learning
+LayoutLM, Donut
+Document Ai
+Extraction des informations importantes,
+structuration
+Lama Qwen, Mistral via Ollama
+LLM local
+c: transtormation
+donnees exploitables
+en
+Socle applicatif de la plateforme
+Python, FastAPI
+Backend
+Workflows automatiques de validation,
+classenent
+Celery
+n8n,
+Automation
+archivage et signalement
+PostgreSQL MongoDB
+Databatc
+Conservation des donnees
+Streamlit ou React
+Frontend
+Intertace utilisateur
+12. Contraintes du projet
+Rct:
+Contrainte
+Respecter le contexte initial et le sujet du projet  sans les modifier .
+CT-01
+PaddleOCR EasyOCR; Tesseract LayoutLM, Donut
+Utiliser uniquement les technologies proposees
+Celery:
+PostgreSQL MongoDB Streamlit ou
+Llama Qwen; Mistral via Ollama Python; FastAPL n8n,
+CT-02
+Rcact
+CT-03
+Ne supprimer ni remplacer aucune technologic proposee
+Utiliser un LLM local, via Ollama
+C1-04
+elargir ke perimetre
+Ne pas ajouter de fonctionnalite non mentionnee dans Ia description &
+ne pas
+CT-OS
+tonctionnel:
+Organiser le developpement en etapes, chaque etape devant etre terminee et verifee avant de passer
+CT-06
+Ia suivante
+Page 9
+Cahicr
+chargcs
+dos
+Documcnt dc rcicrcncc
+
+Intelligent Document Processing
+Canicr des charges
+Busincs: Automation
+13. Tests et validation
+La validation consiste a verifier, pour chaque etape du processus, quc le resultat attendu est obtenu,
+puis que Tensemble fonctionne de bout en bout sur des documents des types concernes
+Etape testee
+Verification
+Lecture OCR
+Le contenu des documents €st lu automatiquement
+Learning
+analyses par les modeles de Document AL
+Deep
+Analyse
+Les documents sont
+Extraction par le LLM Iocal
+Les informations importantes sont extraites
+Structuration
+Les Informations extraltes sont structufles
+Les informations sont transformees en donnees exploitables et conservees dans
+Donnees exploitables
+Jes
+bases dc donnees
+Les workflows se declencient automatiquement et valident, classent, archivent
+Workilows
+ou signalent les documents
+Le processus comple: fonctionne sur des factures, contrats, tormulaires et
+Bout en bout
+documents administratifs
+14. Livrables attendus
+Ref
+Livrable
+Plateforme fonctionnelle assurant le processus complet de la lecture des documents au
+Li
+declenchement des workflows
+Code source propre et structure
+L2
+Documentation de Ia conception technique (architecture, pipeline, structure du projet) et des etapes
+L3
+de realisation;
+Present cahier des charges
+Page 10
+Cahicr
+chargcs
+dos
+Documcnt dc rcicrcncc
+
+Intelligent Document Processing
+Canicr des charges
+Busincs: Automation
+15. Criteres d'acceptation
+Condition dacceptation
+Rcfa
+Critere
+grace
+CA-01
+4 /OCR
+Les documents sont lus automatiquement
+Lecture
+Les documents sont analyses grice au
+Learning
+Deep
+Analyse
+CA-02
+Extraction
+Un LLM local extrait les informations importantes
+CA-03
+CA-04
+Structuration
+Les intormations extraites sont structurees
+Donnees exploitables
+Les intormations sont transtormees en donnees exploitables
+CA-05
+Workflows
+CA-06
+Des workllows automatiques sont declenches
+Les documents sont valides, classes, archives OU signales
+CA-07
+Decision
+Technologies
+Les technologies proposees sont respectees
+sans ajout ni remplacement
+CA-08
+CA-09
+Perimetre
+Aucune fonctionnalite non mentionnee dans Ia description nest ajoutee
+16. Conclusion
+Document Processing
+probleme
+Le   projet   Intelligent
+Business Automation
+repond
+du
+au
+traitement manuel des factures, contrats, formulaires et documents administratifs, long et sujet aux
+grace
+a /OCR et
+Il propose une plateforme qui lit automatiquement les documents
+erreurs de saisie
+Deep Learning; dont un LLM local extrait; structure et transforme les informations importantes en
+au
+donnces exploitables
+des workflows automatiques
+pour valider, classer
+Le systeme declenche ensuite
+archiver OU
+signaler les documents Le present cahier des charges, etabli exclusivement &
+partir
+de Ia description
+officiclle et des technologics proposces, sert de reference pour la rcalisation ct Ia verification de la
+plateforme
+Page 11
+Cahicr
+chargcs
+dos
+Documcnt dc rcicrcncc

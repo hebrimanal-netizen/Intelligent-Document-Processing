@@ -1,0 +1,14 @@
+# Libraries used by the local pipeline. Do not install PaddleOCR or transformers from this file.
+# PaddleOCR runs in F:\idp-envs\paddle. LayoutLMv3 and Donut run in F:\idp-envs\dl.
+# Heavy weights stay on F: and are not downloaded by this file.
+numpy
+opencv-python
+Pillow
+pymupdf
+pydantic
+httpx
+easyocr
+pytesseract
+pytest
+scikit-learn
+joblib

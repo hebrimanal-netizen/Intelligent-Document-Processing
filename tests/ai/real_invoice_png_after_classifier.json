@@ -1,0 +1,280 @@
+{
+  "document_type": "invoice",
+  "source_name": "sample_invoice_rendered.png",
+  "extracted_text": "INVOICE\nSupplier: ACME SA\nInvoice number: FAC-001\nInvoice date: 2026-12-05\nTotal before tax: 10000\nTax amount: 2000\nTotal including tax: 12000\nCurrency: EUR",
+  "extracted_data": {
+    "supplier": "ACME SA",
+    "invoice_number": "FAC-001",
+    "invoice_date": "2026-12-05",
+    "due_date": null,
+    "total_before_tax": 10000,
+    "tax_amount": 2000,
+    "total_including_tax": 12000,
+    "currency": "EUR"
+  },
+  "document_analysis": {
+    "model": null,
+    "status": "not_run",
+    "detail": "LayoutLM and Donut were not executed.",
+    "layoutlm": {
+      "status": "unavailable",
+      "executed": false,
+      "reason": "transformers is not installed; weights are absent; download is not authorized: a HEAD request on 2026-12-07 reported Content-Length 453093832 for microsoft/layoutlm-base-uncased pytorch_model.bin, which is above 50 MB, so the file was not downloaded; Installed torch build is 2.13.0+cpu. No CUDA wheel is installed and no NVIDIA GPU run was started.",
+      "command": "pip install transformers\nhuggingface-cli download microsoft/layoutlm-base-uncased --local-dir F:\\idp-models\\layoutlm",
+      "weights_dir": null,
+      "ram": {
+        "free_bytes": 2397315072,
+        "total_bytes": 16802689024,
+        "free_gb": 2.23,
+        "total_gb": 15.65
+      },
+      "torch": "2.13.0+cpu",
+      "model_id": "microsoft/layoutlm-base-uncased"
+    },
+    "donut": {
+      "status": "unavailable",
+      "executed": false,
+      "reason": "transformers is not installed; weights are absent; download is not authorized: a HEAD request on 2026-12-07 reported Content-Length 809168699 for naver-clova-ix/donut-base pytorch_model.bin, which is above 50 MB, so the file was not downloaded; Installed torch build is 2.13.0+cpu. No CUDA wheel is installed and no NVIDIA GPU run was started.",
+      "command": "pip install transformers\nhuggingface-cli download naver-clova-ix/donut-base --local-dir F:\\idp-models\\donut",
+      "weights_dir": null,
+      "ram": {
+        "free_bytes": 2392236032,
+        "total_bytes": 16802689024,
+        "free_gb": 2.23,
+        "total_gb": 15.65
+      },
+      "torch": "2.13.0+cpu",
+      "model_id": "naver-clova-ix/donut-base"
+    }
+  },
+  "processing_status": "partial",
+  "errors": [],
+  "ocr": {
+    "engine": "easyocr",
+    "page_count": 1,
+    "full_text": "INVOICE\nSupplier: ACME SA\nInvoice number: FAC-001\nInvoice date: 2026-12-05\nTotal before tax: 10000\nTax amount: 2000\nTotal including tax: 12000\nCurrency: EUR",
+    "pages": [
+      {
+        "page_number": 1,
+        "width": 1272,
+        "height": 1800,
+        "lines": [
+          {
+            "text": "INVOICE",
+            "confidence": 0.9997609312377389,
+            "bbox": [
+              [
+                151.0,
+                139.0
+              ],
+              [
+                405.0,
+                139.0
+              ],
+              [
+                405.0,
+                203.0
+              ],
+              [
+                151.0,
+                203.0
+              ]
+            ]
+          },
+          {
+            "text": "Supplier: ACME SA",
+            "confidence": 0.9842483904576977,
+            "bbox": [
+              [
+                147.0,
+                257.0
+              ],
+              [
+                492.0,
+                257.0
+              ],
+              [
+                492.0,
+                313.0
+              ],
+              [
+                147.0,
+                313.0
+              ]
+            ]
+          },
+          {
+            "text": "Invoice number: FAC-001",
+            "confidence": 0.7030306046689088,
+            "bbox": [
+              [
+                148.0,
+                361.0
+              ],
+              [
+                593.0,
+                361.0
+              ],
+              [
+                593.0,
+                405.0
+              ],
+              [
+                148.0,
+                405.0
+              ]
+            ]
+          },
+          {
+            "text": "Invoice date: 2026-12-05",
+            "confidence": 0.7683148036827208,
+            "bbox": [
+              [
+                149.0,
+                465.0
+              ],
+              [
+                582.0,
+                465.0
+              ],
+              [
+                582.0,
+                509.0
+              ],
+              [
+                149.0,
+                509.0
+              ]
+            ]
+          },
+          {
+            "text": "Total before tax: 10000",
+            "confidence": 0.8885642320155244,
+            "bbox": [
+              [
+                151.0,
+                567.0
+              ],
+              [
+                553.0,
+                567.0
+              ],
+              [
+                553.0,
+                611.0
+              ],
+              [
+                151.0,
+                611.0
+              ]
+            ]
+          },
+          {
+            "text": "Tax amount: 2000",
+            "confidence": 0.7949870158873552,
+            "bbox": [
+              [
+                153.0,
+                670.0
+              ],
+              [
+                468.0,
+                670.0
+              ],
+              [
+                468.0,
+                713.0
+              ],
+              [
+                153.0,
+                713.0
+              ]
+            ]
+          },
+          {
+            "text": "Total including tax: 12000",
+            "confidence": 0.9999274537015066,
+            "bbox": [
+              [
+                149.0,
+                764.0
+              ],
+              [
+                599.0,
+                764.0
+              ],
+              [
+                599.0,
+                826.0
+              ],
+              [
+                149.0,
+                826.0
+              ]
+            ]
+          },
+          {
+            "text": "Currency: EUR",
+            "confidence": 0.9997810415005994,
+            "bbox": [
+              [
+                146.0,
+                872.0
+              ],
+              [
+                416.0,
+                872.0
+              ],
+              [
+                416.0,
+                927.0
+              ],
+              [
+                146.0,
+                927.0
+              ]
+            ]
+          }
+        ],
+        "text": "INVOICE\nSupplier: ACME SA\nInvoice number: FAC-001\nInvoice date: 2026-12-05\nTotal before tax: 10000\nTax amount: 2000\nTotal including tax: 12000\nCurrency: EUR",
+        "mean_confidence": 0.8923268091440064
+      }
+    ],
+    "errors": []
+  },
+  "raw_llm_output": "{\n  \"supplier\": \"ACME SA\",\n  \"invoice_number\": \"FAC-001\",\n  \"invoice_date\": \"2026-12-05\",\n  \"due_date\": null,\n  \"total_before_tax\": 10000,\n  \"tax_amount\": 2000,\n  \"total_including_tax\": 12000,\n  \"currency\": \"EUR\"\n}",
+  "classification": {
+    "source": "qwen2.5:1.5b",
+    "model": "qwen2.5:1.5b",
+    "document_type": "invoice",
+    "raw_llm_output": "{\"document_type\": \"invoice\"}",
+    "final_document_type": "invoice"
+  },
+  "field_evidence": {
+    "supplier": "INVOICE Supplier: ACME SA Invoice number: FAC-001 Invoice date: 2",
+    "invoice_number": "VOICE Supplier: ACME SA Invoice number: FAC-001 Invoice date: 2026-12-05 Total before t",
+    "invoice_date": "A Invoice number: FAC-001 Invoice date: 2026-12-05 Total before tax: 10000 Tax amount: 200",
+    "total_before_tax": "oice date: 2026-12-05 Total before tax: 10000 Tax amount: 2000 Total including tax: 1",
+    "tax_amount": "-05 Total before tax: 10000 Tax amount: 2000 Total including tax: 12000 Currency: EU",
+    "total_including_tax": "0 Tax amount: 2000 Total including tax: 12000 Currency: EUR",
+    "currency": "00 Total including tax: 12000 Currency: EUR"
+  },
+  "unexecuted_components": [
+    {
+      "name": "paddleocr",
+      "status": "unavailable",
+      "executed": false,
+      "detail": "PaddleOCR is not installed. The interface is ready and no text was generated."
+    },
+    {
+      "name": "tesseract",
+      "status": "unavailable",
+      "executed": false,
+      "detail": "Tesseract binary was not found on PATH or in the usual Windows install paths. The binary was not installed and the engine was not executed."
+    }
+  ],
+  "ocr_comparison": {
+    "status": "not_run",
+    "detail": "PaddleOCR and Tesseract were not executed, so no engine comparison was produced."
+  }
+}

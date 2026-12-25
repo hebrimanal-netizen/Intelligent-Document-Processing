@@ -1,0 +1,17 @@
+{
+  "english_source": "C:\\Users\\info\\Intelligent-Document-Processing\\tests\\ai\\fixtures\\sample_invoice.pdf",
+  "french_source": "C:\\Users\\info\\Intelligent-Document-Processing\\tests\\ai\\fixtures\\generated_french_note.pdf",
+  "french_fixture": "PROJECT-GENERATED FIXTURE",
+  "latin_md5": "469869130aad1a34e8f9086f4262bc59",
+  "english_text": "INVOICE\nSupplier: ACME SA\nInvoice number: FAC-001\nInvoice date: 2026-12-05\nTotal before tax: 10000\nTax amount: 2000\nTotal including tax: 12000\nCurrency: EUR",
+  "french_text": "PROJECT-GENERATED FIXTURE\nNOT A PUBLIC DATASET\nNOTE FRANÇAISE\nClient: Société Générale\nDate: 2026-12-07\nMontant: 1234,50 EUR\nObjet: réception du matériel déjà livré.",
+  "printed_french_lines": [
+    "PROJECT-GENERATED FIXTURE",
+    "NOT A PUBLIC DATASET",
+    "NOTE FRANÇAISE",
+    "Client: Société Générale",
+    "Date: 2026-12-07",
+    "Montant: 1234,50 EUR",
+    "Objet: réception du matériel déjà livré."
+  ]
+}

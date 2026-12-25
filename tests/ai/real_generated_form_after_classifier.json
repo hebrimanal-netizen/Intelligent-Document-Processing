@@ -1,0 +1,300 @@
+{
+  "document_type": "form",
+  "source_name": "generated_form.pdf",
+  "extracted_text": "PROJECT-GENERATED FIXTURE\nNOT A PUBLIC DATASET\nFORM\nForm type: Leave Request\nField name: Employee name\nField value: Ada Lovelace\nField name: Department\nField value: Research\nSubmit this form before the leave starts_",
+  "extracted_data": {
+    "form_type": "Leave Request",
+    "field_names": [
+      "Employee name",
+      "Department"
+    ],
+    "field_values": [
+      "Ada Lovelace",
+      "Research"
+    ],
+    "important_information": null
+  },
+  "document_analysis": {
+    "model": null,
+    "status": "not_run",
+    "detail": "LayoutLM and Donut were not executed.",
+    "layoutlm": {
+      "status": "unavailable",
+      "executed": false,
+      "reason": "transformers is not installed; weights are absent; download is not authorized: a HEAD request on 2026-12-07 reported Content-Length 453093832 for microsoft/layoutlm-base-uncased pytorch_model.bin, which is above 50 MB, so the file was not downloaded; Installed torch build is 2.13.0+cpu. No CUDA wheel is installed and no NVIDIA GPU run was started.",
+      "command": "pip install transformers\nhuggingface-cli download microsoft/layoutlm-base-uncased --local-dir F:\\idp-models\\layoutlm",
+      "weights_dir": null,
+      "ram": {
+        "free_bytes": 2922958848,
+        "total_bytes": 16802689024,
+        "free_gb": 2.72,
+        "total_gb": 15.65
+      },
+      "torch": "2.13.0+cpu",
+      "model_id": "microsoft/layoutlm-base-uncased"
+    },
+    "donut": {
+      "status": "unavailable",
+      "executed": false,
+      "reason": "transformers is not installed; weights are absent; download is not authorized: a HEAD request on 2026-12-07 reported Content-Length 809168699 for naver-clova-ix/donut-base pytorch_model.bin, which is above 50 MB, so the file was not downloaded; Installed torch build is 2.13.0+cpu. No CUDA wheel is installed and no NVIDIA GPU run was started.",
+      "command": "pip install transformers\nhuggingface-cli download naver-clova-ix/donut-base --local-dir F:\\idp-models\\donut",
+      "weights_dir": null,
+      "ram": {
+        "free_bytes": 2916298752,
+        "total_bytes": 16802689024,
+        "free_gb": 2.72,
+        "total_gb": 15.65
+      },
+      "torch": "2.13.0+cpu",
+      "model_id": "naver-clova-ix/donut-base"
+    }
+  },
+  "processing_status": "partial",
+  "errors": [],
+  "ocr": {
+    "engine": "easyocr",
+    "page_count": 1,
+    "full_text": "PROJECT-GENERATED FIXTURE\nNOT A PUBLIC DATASET\nFORM\nForm type: Leave Request\nField name: Employee name\nField value: Ada Lovelace\nField name: Department\nField value: Research\nSubmit this form before the leave starts_",
+    "pages": [
+      {
+        "page_number": 1,
+        "width": 1272,
+        "height": 1800,
+        "lines": [
+          {
+            "text": "PROJECT-GENERATED FIXTURE",
+            "confidence": 0.902678646683346,
+            "bbox": [
+              [
+                100.0,
+                112.0
+              ],
+              [
+                849.0,
+                112.0
+              ],
+              [
+                849.0,
+                164.0
+              ],
+              [
+                100.0,
+                164.0
+              ]
+            ]
+          },
+          {
+            "text": "NOT A PUBLIC DATASET",
+            "confidence": 0.7428657940275739,
+            "bbox": [
+              [
+                100.0,
+                187.0
+              ],
+              [
+                662.0,
+                187.0
+              ],
+              [
+                662.0,
+                240.0
+              ],
+              [
+                100.0,
+                240.0
+              ]
+            ]
+          },
+          {
+            "text": "FORM",
+            "confidence": 0.9999938011169434,
+            "bbox": [
+              [
+                100.0,
+                266.0
+              ],
+              [
+                246.0,
+                266.0
+              ],
+              [
+                246.0,
+                316.0
+              ],
+              [
+                100.0,
+                316.0
+              ]
+            ]
+          },
+          {
+            "text": "Form type: Leave Request",
+            "confidence": 0.6930097706905044,
+            "bbox": [
+              [
+                101.0,
+                354.0
+              ],
+              [
+                511.0,
+                354.0
+              ],
+              [
+                511.0,
+                399.0
+              ],
+              [
+                101.0,
+                399.0
+              ]
+            ]
+          },
+          {
+            "text": "Field name: Employee name",
+            "confidence": 0.8825194655920444,
+            "bbox": [
+              [
+                98.0,
+                427.0
+              ],
+              [
+                544.0,
+                427.0
+              ],
+              [
+                544.0,
+                480.0
+              ],
+              [
+                98.0,
+                480.0
+              ]
+            ]
+          },
+          {
+            "text": "Field value: Ada Lovelace",
+            "confidence": 0.9968733040074172,
+            "bbox": [
+              [
+                101.0,
+                509.0
+              ],
+              [
+                499.0,
+                509.0
+              ],
+              [
+                499.0,
+                547.0
+              ],
+              [
+                101.0,
+                547.0
+              ]
+            ]
+          },
+          {
+            "text": "Field name: Department",
+            "confidence": 0.741019128312355,
+            "bbox": [
+              [
+                98.0,
+                581.0
+              ],
+              [
+                476.0,
+                581.0
+              ],
+              [
+                476.0,
+                631.0
+              ],
+              [
+                98.0,
+                631.0
+              ]
+            ]
+          },
+          {
+            "text": "Field value: Research",
+            "confidence": 0.8199116184096953,
+            "bbox": [
+              [
+                101.0,
+                663.0
+              ],
+              [
+                437.0,
+                663.0
+              ],
+              [
+                437.0,
+                701.0
+              ],
+              [
+                101.0,
+                701.0
+              ]
+            ]
+          },
+          {
+            "text": "Submit this form before the leave starts_",
+            "confidence": 0.7760914786575409,
+            "bbox": [
+              [
+                97.0,
+                736.0
+              ],
+              [
+                704.0,
+                736.0
+              ],
+              [
+                704.0,
+                777.0
+              ],
+              [
+                97.0,
+                777.0
+              ]
+            ]
+          }
+        ],
+        "text": "PROJECT-GENERATED FIXTURE\nNOT A PUBLIC DATASET\nFORM\nForm type: Leave Request\nField name: Employee name\nField value: Ada Lovelace\nField name: Department\nField value: Research\nSubmit this form before the leave starts_",
+        "mean_confidence": 0.8394403341663801
+      }
+    ],
+    "errors": []
+  },
+  "raw_llm_output": "{\n  \"form_type\": \"Leave Request\",\n  \"field_names\": [\n    \"Employee name\",\n    \"Department\"\n  ],\n  \"field_values\": [\n    \"Ada Lovelace\",\n    \"Research\"\n  ],\n  \"important_information\": null\n}",
+  "classification": {
+    "source": "qwen2.5:1.5b",
+    "model": "qwen2.5:1.5b",
+    "document_type": "form",
+    "raw_llm_output": "{\"document_type\": \"form\"}",
+    "final_document_type": "form"
+  },
+  "field_evidence": {
+    "form_type": "RE NOT A PUBLIC DATASET FORM Form type: Leave Request Field name: Employee name Field value:",
+    "field_names": "RM Form type: Leave Request Field name: Employee name Field value: Ada Lovelace Field name: D | e Field value: Ada Lovelace Field name: Department Field value: Research Submit this form",
+    "field_values": "Field name: Employee name Field value: Ada Lovelace Field name: Department Field value: Res | ace Field name: Department Field value: Research Submit this form before the leave start"
+  },
+  "unexecuted_components": [
+    {
+      "name": "paddleocr",
+      "status": "unavailable",
+      "executed": false,
+      "detail": "PaddleOCR is not installed. The interface is ready and no text was generated."
+    },
+    {
+      "name": "tesseract",
+      "status": "unavailable",
+      "executed": false,
+      "detail": "Tesseract binary was not found on PATH or in the usual Windows install paths. The binary was not installed and the engine was not executed."
+    }
+  ],
+  "ocr_comparison": {
+    "status": "not_run",
+    "detail": "PaddleOCR and Tesseract were not executed, so no engine comparison was produced."
+  }
+}

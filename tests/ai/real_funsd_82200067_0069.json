@@ -1,0 +1,995 @@
+{
+  "document_type": "form",
+  "source_name": "82200067_0069.png",
+  "extracted_text": "40\n71n\nLAllus\n010\n0\nBIt\n44y\n'ov\nTD\nFnehuiala\nevinauumlDn\nMhCI\nA1ca\nCatn i# JcontaL Mith r tilcie Grtu\nCt\nDniot\nFr\nLer\nOion\nF47\nFaeon\ncaran\nRra\nEila\nDot\nDl *\nIr\n4X\n0no\nMhid\n4t\n74\nLatt\nAcCO NTSAn C1ns HiADQuANTUALDHANTrroC\ntinc\"\n3toceg  ood Goid Mintho ixite On ULTrA Uqits ico $\nMcrisi\n019\n1\nPatt\nPtd|",
+  "extracted_data": {
+    "form_type": null,
+    "field_names": null,
+    "field_values": null,
+    "important_information": null
+  },
+  "document_analysis": {
+    "model": null,
+    "status": "not_run",
+    "detail": "LayoutLM and Donut were not executed.",
+    "layoutlm": {
+      "status": "unavailable",
+      "executed": false,
+      "reason": "transformers is not installed; weights are absent; download is not authorized: a HEAD request on 2026-12-07 reported Content-Length 453093832 for microsoft/layoutlm-base-uncased pytorch_model.bin, which is above 50 MB, so the file was not downloaded; Installed torch build is 2.13.0+cpu. No CUDA wheel is installed and no NVIDIA GPU run was started.",
+      "command": "pip install transformers\nhuggingface-cli download microsoft/layoutlm-base-uncased --local-dir F:\\idp-models\\layoutlm",
+      "weights_dir": null,
+      "ram": {
+        "free_bytes": 2170593280,
+        "total_bytes": 16802689024,
+        "free_gb": 2.02,
+        "total_gb": 15.65
+      },
+      "torch": "2.13.0+cpu",
+      "model_id": "microsoft/layoutlm-base-uncased"
+    },
+    "donut": {
+      "status": "unavailable",
+      "executed": false,
+      "reason": "transformers is not installed; weights are absent; download is not authorized: a HEAD request on 2026-12-07 reported Content-Length 809168699 for naver-clova-ix/donut-base pytorch_model.bin, which is above 50 MB, so the file was not downloaded; Installed torch build is 2.13.0+cpu. No CUDA wheel is installed and no NVIDIA GPU run was started.",
+      "command": "pip install transformers\nhuggingface-cli download naver-clova-ix/donut-base --local-dir F:\\idp-models\\donut",
+      "weights_dir": null,
+      "ram": {
+        "free_bytes": 2178134016,
+        "total_bytes": 16802689024,
+        "free_gb": 2.03,
+        "total_gb": 15.65
+      },
+      "torch": "2.13.0+cpu",
+      "model_id": "naver-clova-ix/donut-base"
+    }
+  },
+  "processing_status": "partial",
+  "errors": [
+    "Invalid JSON: Expecting value",
+    "Invalid JSON: Expecting value"
+  ],
+  "ocr": {
+    "engine": "easyocr",
+    "page_count": 1,
+    "full_text": "40\n71n\nLAllus\n010\n0\nBIt\n44y\n'ov\nTD\nFnehuiala\nevinauumlDn\nMhCI\nA1ca\nCatn i# JcontaL Mith r tilcie Grtu\nCt\nDniot\nFr\nLer\nOion\nF47\nFaeon\ncaran\nRra\nEila\nDot\nDl *\nIr\n4X\n0no\nMhid\n4t\n74\nLatt\nAcCO NTSAn C1ns HiADQuANTUALDHANTrroC\ntinc\"\n3toceg  ood Goid Mintho ixite On ULTrA Uqits ico $\nMcrisi\n019\n1\nPatt\nPtd|",
+    "pages": [
+      {
+        "page_number": 1,
+        "width": 754,
+        "height": 1000,
+        "lines": [
+          {
+            "text": "40",
+            "confidence": 0.008339888516961576,
+            "bbox": [
+              [
+                633.0,
+                73.0
+              ],
+              [
+                665.0,
+                73.0
+              ],
+              [
+                665.0,
+                87.0
+              ],
+              [
+                633.0,
+                87.0
+              ]
+            ]
+          },
+          {
+            "text": "71n",
+            "confidence": 0.13696596308403466,
+            "bbox": [
+              [
+                421.0,
+                77.0
+              ],
+              [
+                449.0,
+                77.0
+              ],
+              [
+                449.0,
+                91.0
+              ],
+              [
+                421.0,
+                91.0
+              ]
+            ]
+          },
+          {
+            "text": "LAllus",
+            "confidence": 0.016319443436414238,
+            "bbox": [
+              [
+                357.0,
+                79.0
+              ],
+              [
+                417.0,
+                79.0
+              ],
+              [
+                417.0,
+                91.0
+              ],
+              [
+                357.0,
+                91.0
+              ]
+            ]
+          },
+          {
+            "text": "010",
+            "confidence": 0.2174158054229481,
+            "bbox": [
+              [
+                201.0,
+                81.0
+              ],
+              [
+                235.0,
+                81.0
+              ],
+              [
+                235.0,
+                97.0
+              ],
+              [
+                201.0,
+                97.0
+              ]
+            ]
+          },
+          {
+            "text": "0",
+            "confidence": 0.04669592222699692,
+            "bbox": [
+              [
+                239.0,
+                83.0
+              ],
+              [
+                261.0,
+                83.0
+              ],
+              [
+                261.0,
+                95.0
+              ],
+              [
+                239.0,
+                95.0
+              ]
+            ]
+          },
+          {
+            "text": "BIt",
+            "confidence": 0.016201799475071568,
+            "bbox": [
+              [
+                71.0,
+                85.0
+              ],
+              [
+                127.0,
+                85.0
+              ],
+              [
+                127.0,
+                97.0
+              ],
+              [
+                71.0,
+                97.0
+              ]
+            ]
+          },
+          {
+            "text": "44y",
+            "confidence": 0.10698592019899218,
+            "bbox": [
+              [
+                441.0,
+                167.0
+              ],
+              [
+                469.0,
+                167.0
+              ],
+              [
+                469.0,
+                181.0
+              ],
+              [
+                441.0,
+                181.0
+              ]
+            ]
+          },
+          {
+            "text": "'ov",
+            "confidence": 0.011482364408985538,
+            "bbox": [
+              [
+                65.0,
+                177.0
+              ],
+              [
+                99.0,
+                177.0
+              ],
+              [
+                99.0,
+                191.0
+              ],
+              [
+                65.0,
+                191.0
+              ]
+            ]
+          },
+          {
+            "text": "TD",
+            "confidence": 0.0030923364288791594,
+            "bbox": [
+              [
+                445.0,
+                195.0
+              ],
+              [
+                485.0,
+                195.0
+              ],
+              [
+                485.0,
+                209.0
+              ],
+              [
+                445.0,
+                209.0
+              ]
+            ]
+          },
+          {
+            "text": "Fnehuiala",
+            "confidence": 0.0006823815935463247,
+            "bbox": [
+              [
+                486.0,
+                222.0
+              ],
+              [
+                530.0,
+                222.0
+              ],
+              [
+                530.0,
+                230.0
+              ],
+              [
+                486.0,
+                230.0
+              ]
+            ]
+          },
+          {
+            "text": "evinauumlDn",
+            "confidence": 0.01060392157738891,
+            "bbox": [
+              [
+                216.0,
+                223.0
+              ],
+              [
+                477.0,
+                223.0
+              ],
+              [
+                477.0,
+                243.0
+              ],
+              [
+                216.0,
+                243.0
+              ]
+            ]
+          },
+          {
+            "text": "MhCI",
+            "confidence": 0.03927576169371605,
+            "bbox": [
+              [
+                67.0,
+                231.0
+              ],
+              [
+                121.0,
+                231.0
+              ],
+              [
+                121.0,
+                245.0
+              ],
+              [
+                67.0,
+                245.0
+              ]
+            ]
+          },
+          {
+            "text": "A1ca",
+            "confidence": 0.017571311444044113,
+            "bbox": [
+              [
+                71.0,
+                301.0
+              ],
+              [
+                111.0,
+                301.0
+              ],
+              [
+                111.0,
+                315.0
+              ],
+              [
+                71.0,
+                315.0
+              ]
+            ]
+          },
+          {
+            "text": "Catn i# JcontaL Mith r tilcie Grtu",
+            "confidence": 0.0001172317102877358,
+            "bbox": [
+              [
+                115.0,
+                320.0
+              ],
+              [
+                385.0,
+                320.0
+              ],
+              [
+                385.0,
+                341.0
+              ],
+              [
+                115.0,
+                341.0
+              ]
+            ]
+          },
+          {
+            "text": "Ct",
+            "confidence": 0.05800543360916547,
+            "bbox": [
+              [
+                71.0,
+                329.0
+              ],
+              [
+                105.0,
+                329.0
+              ],
+              [
+                105.0,
+                343.0
+              ],
+              [
+                71.0,
+                343.0
+              ]
+            ]
+          },
+          {
+            "text": "Dniot",
+            "confidence": 0.004716975370946954,
+            "bbox": [
+              [
+                71.0,
+                355.0
+              ],
+              [
+                121.0,
+                355.0
+              ],
+              [
+                121.0,
+                369.0
+              ],
+              [
+                71.0,
+                369.0
+              ]
+            ]
+          },
+          {
+            "text": "Fr",
+            "confidence": 0.00739589904910499,
+            "bbox": [
+              [
+                541.0,
+                371.0
+              ],
+              [
+                573.0,
+                371.0
+              ],
+              [
+                573.0,
+                385.0
+              ],
+              [
+                541.0,
+                385.0
+              ]
+            ]
+          },
+          {
+            "text": "Ler",
+            "confidence": 0.006284129461604367,
+            "bbox": [
+              [
+                439.0,
+                373.0
+              ],
+              [
+                507.0,
+                373.0
+              ],
+              [
+                507.0,
+                387.0
+              ],
+              [
+                439.0,
+                387.0
+              ]
+            ]
+          },
+          {
+            "text": "Oion",
+            "confidence": 0.11647424101829529,
+            "bbox": [
+              [
+                383.0,
+                375.0
+              ],
+              [
+                431.0,
+                375.0
+              ],
+              [
+                431.0,
+                389.0
+              ],
+              [
+                383.0,
+                389.0
+              ]
+            ]
+          },
+          {
+            "text": "F47",
+            "confidence": 0.007839477045440434,
+            "bbox": [
+              [
+                231.0,
+                381.0
+              ],
+              [
+                261.0,
+                381.0
+              ],
+              [
+                261.0,
+                393.0
+              ],
+              [
+                231.0,
+                393.0
+              ]
+            ]
+          },
+          {
+            "text": "Faeon",
+            "confidence": 0.003685258926229595,
+            "bbox": [
+              [
+                89.0,
+                383.0
+              ],
+              [
+                139.0,
+                383.0
+              ],
+              [
+                139.0,
+                397.0
+              ],
+              [
+                89.0,
+                397.0
+              ]
+            ]
+          },
+          {
+            "text": "caran",
+            "confidence": 0.00503340569743032,
+            "bbox": [
+              [
+                151.0,
+                383.0
+              ],
+              [
+                193.0,
+                383.0
+              ],
+              [
+                193.0,
+                395.0
+              ],
+              [
+                151.0,
+                395.0
+              ]
+            ]
+          },
+          {
+            "text": "Rra",
+            "confidence": 0.007539853720549823,
+            "bbox": [
+              [
+                543.0,
+                399.0
+              ],
+              [
+                575.0,
+                399.0
+              ],
+              [
+                575.0,
+                413.0
+              ],
+              [
+                543.0,
+                413.0
+              ]
+            ]
+          },
+          {
+            "text": "Eila",
+            "confidence": 0.00351635436527431,
+            "bbox": [
+              [
+                439.0,
+                401.0
+              ],
+              [
+                505.0,
+                401.0
+              ],
+              [
+                505.0,
+                415.0
+              ],
+              [
+                439.0,
+                415.0
+              ]
+            ]
+          },
+          {
+            "text": "Dot",
+            "confidence": 0.08081792282840362,
+            "bbox": [
+              [
+                383.0,
+                403.0
+              ],
+              [
+                433.0,
+                403.0
+              ],
+              [
+                433.0,
+                417.0
+              ],
+              [
+                383.0,
+                417.0
+              ]
+            ]
+          },
+          {
+            "text": "Dl *",
+            "confidence": 0.003781742649152875,
+            "bbox": [
+              [
+                233.0,
+                407.0
+              ],
+              [
+                287.0,
+                407.0
+              ],
+              [
+                287.0,
+                421.0
+              ],
+              [
+                233.0,
+                421.0
+              ]
+            ]
+          },
+          {
+            "text": "Ir",
+            "confidence": 0.10299631154600501,
+            "bbox": [
+              [
+                89.0,
+                411.0
+              ],
+              [
+                139.0,
+                411.0
+              ],
+              [
+                139.0,
+                425.0
+              ],
+              [
+                89.0,
+                425.0
+              ]
+            ]
+          },
+          {
+            "text": "4X",
+            "confidence": 0.006932157934385876,
+            "bbox": [
+              [
+                545.0,
+                427.0
+              ],
+              [
+                575.0,
+                427.0
+              ],
+              [
+                575.0,
+                439.0
+              ],
+              [
+                545.0,
+                439.0
+              ]
+            ]
+          },
+          {
+            "text": "0no",
+            "confidence": 0.025091593366418558,
+            "bbox": [
+              [
+                383.0,
+                431.0
+              ],
+              [
+                433.0,
+                431.0
+              ],
+              [
+                433.0,
+                445.0
+              ],
+              [
+                383.0,
+                445.0
+              ]
+            ]
+          },
+          {
+            "text": "Mhid",
+            "confidence": 0.0006306000286713243,
+            "bbox": [
+              [
+                441.0,
+                431.0
+              ],
+              [
+                477.0,
+                431.0
+              ],
+              [
+                477.0,
+                443.0
+              ],
+              [
+                441.0,
+                443.0
+              ]
+            ]
+          },
+          {
+            "text": "4t",
+            "confidence": 0.03960501024771534,
+            "bbox": [
+              [
+                233.0,
+                435.0
+              ],
+              [
+                263.0,
+                435.0
+              ],
+              [
+                263.0,
+                449.0
+              ],
+              [
+                233.0,
+                449.0
+              ]
+            ]
+          },
+          {
+            "text": "74",
+            "confidence": 0.2175946351042091,
+            "bbox": [
+              [
+                91.0,
+                439.0
+              ],
+              [
+                141.0,
+                439.0
+              ],
+              [
+                141.0,
+                453.0
+              ],
+              [
+                91.0,
+                453.0
+              ]
+            ]
+          },
+          {
+            "text": "Latt",
+            "confidence": 0.03289466351270676,
+            "bbox": [
+              [
+                153.0,
+                439.0
+              ],
+              [
+                189.0,
+                439.0
+              ],
+              [
+                189.0,
+                453.0
+              ],
+              [
+                153.0,
+                453.0
+              ]
+            ]
+          },
+          {
+            "text": "AcCO NTSAn C1ns HiADQuANTUALDHANTrroC",
+            "confidence": 7.485477889772125e-05,
+            "bbox": [
+              [
+                152.0,
+                494.0
+              ],
+              [
+                532.0,
+                494.0
+              ],
+              [
+                532.0,
+                522.0
+              ],
+              [
+                152.0,
+                522.0
+              ]
+            ]
+          },
+          {
+            "text": "tinc\"",
+            "confidence": 0.06282219007234793,
+            "bbox": [
+              [
+                105.0,
+                507.0
+              ],
+              [
+                151.0,
+                507.0
+              ],
+              [
+                151.0,
+                523.0
+              ],
+              [
+                105.0,
+                523.0
+              ]
+            ]
+          },
+          {
+            "text": "3toceg  ood Goid Mintho ixite On ULTrA Uqits ico $",
+            "confidence": 0.0006128413829900512,
+            "bbox": [
+              [
+                169.0,
+                508.0
+              ],
+              [
+                580.0,
+                508.0
+              ],
+              [
+                580.0,
+                536.0
+              ],
+              [
+                169.0,
+                536.0
+              ]
+            ]
+          },
+          {
+            "text": "Mcrisi",
+            "confidence": 0.3531719682841843,
+            "bbox": [
+              [
+                115.0,
+                521.0
+              ],
+              [
+                171.0,
+                521.0
+              ],
+              [
+                171.0,
+                537.0
+              ],
+              [
+                115.0,
+                537.0
+              ]
+            ]
+          },
+          {
+            "text": "019",
+            "confidence": 0.18432110302915022,
+            "bbox": [
+              [
+                77.0,
+                523.0
+              ],
+              [
+                99.0,
+                523.0
+              ],
+              [
+                99.0,
+                537.0
+              ],
+              [
+                77.0,
+                537.0
+              ]
+            ]
+          },
+          {
+            "text": "1",
+            "confidence": 0.10634897962269463,
+            "bbox": [
+              [
+                682.0,
+                764.0
+              ],
+              [
+                706.0,
+                764.0
+              ],
+              [
+                706.0,
+                872.0
+              ],
+              [
+                682.0,
+                872.0
+              ]
+            ]
+          },
+          {
+            "text": "Patt",
+            "confidence": 0.019026262685656548,
+            "bbox": [
+              [
+                635.0,
+                903.0
+              ],
+              [
+                671.0,
+                903.0
+              ],
+              [
+                671.0,
+                919.0
+              ],
+              [
+                635.0,
+                919.0
+              ]
+            ]
+          },
+          {
+            "text": "Ptd|",
+            "confidence": 0.008449887856841087,
+            "bbox": [
+              [
+                565.0,
+                905.0
+              ],
+              [
+                603.0,
+                905.0
+              ],
+              [
+                603.0,
+                921.0
+              ],
+              [
+                565.0,
+                921.0
+              ]
+            ]
+          }
+        ],
+        "text": "40\n71n\nLAllus\n010\n0\nBIt\n44y\n'ov\nTD\nFnehuiala\nevinauumlDn\nMhCI\nA1ca\nCatn i# JcontaL Mith r tilcie Grtu\nCt\nDniot\nFr\nLer\nOion\nF47\nFaeon\ncaran\nRra\nEila\nDot\nDl *\nIr\n4X\n0no\nMhid\n4t\n74\nLatt\nAcCO NTSAn C1ns HiADQuANTUALDHANTrroC\ntinc\"\n3toceg  ood Goid Mintho ixite On ULTrA Uqits ico $\nMcrisi\n019\n1\nPatt\nPtd|",
+        "mean_confidence": 0.051156434253969256
+      }
+    ],
+    "errors": []
+  },
+  "raw_llm_output": "{\n  \"form_type\": \"registration\",\n  \"field_names\": [\n    \"40\",\n    \"71n\",\n    \"LAllus\",\n    \"010\",\n    \"0\",\n    \"BIt\",\n    \"44y\",\n    \"TOD\",\n    \"Fnehuiala\",\n    \"evinauumlDn\",\n    \"MhCI\",\n    \"A1ca\",\n    \"Catn i# JcontaL Mith r tilcie Grtu\",\n    \"Ct\",\n    \"Dniot\",\n    \"Fr\",\n    \"Ler\",\n    \"Oion\",\n    \"F47\",\n    \"Faeon\",\n    \"caran\",\n    \"Rra\",\n    \"Eila\",\n    \"Dot\",\n    \"Dl *\",\n    \"Ir\",\n    \"0no\",\n    \"Mhid\",\n    \"4t\",\n    \"74\",\n    \"Latt\",\n    \"AcCO NTSAn C1ns HiADQuANTUALDHANTrroC\",\n    \"tinc\\\"\",\n    \"3toceg ood Goid Mintho ixite On ULTrA Uqits ico $\",\n    \"Mcrisi\",\n    \"019\",\n    \"Patt\",\n    \"Ptd|\"\n  ],\n  \"field_values\": [\n    \"40\",\n    \"71n\",\n    \"LAllus\",\n    \"010\",\n    \"0\",\n    \"BIt\",\n    \"44y\",\n    \"TOD\",\n    \"Fnehuiala\",\n    \"evinauumlDn\",\n    \"MhCI\",\n    \"A1ca\",\n    \"Catn i# JcontaL Mith r tilcie Grtu\",\n    \"Ct\",\n    \"Dniot\",\n    \"Fr\",\n    \"Ler\",\n    \"Oion\",\n    \"F47\",\n",
+  "classification": {
+    "source": "qwen2.5:1.5b",
+    "model": "qwen2.5:1.5b",
+    "document_type": "form",
+    "raw_llm_output": "{\"document_type\": \"form\"}"
+  },
+  "unexecuted_components": [
+    {
+      "name": "paddleocr",
+      "status": "unavailable",
+      "executed": false,
+      "detail": "PaddleOCR is not installed. The interface is ready and no text was generated."
+    },
+    {
+      "name": "tesseract",
+      "status": "unavailable",
+      "executed": false,
+      "detail": "Tesseract binary was not found on PATH or in the usual Windows install paths. The binary was not installed and the engine was not executed."
+    }
+  ],
+  "ocr_comparison": {
+    "status": "not_run",
+    "detail": "PaddleOCR and Tesseract were not executed, so no engine comparison was produced."
+  }
+}

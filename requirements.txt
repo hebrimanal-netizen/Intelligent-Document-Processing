@@ -1,0 +1,4 @@
+# Install backend and pipeline packages from the dedicated files.
+# Do not install PaddleOCR or transformers into the backend interpreter.
+-r backend/requirements.txt
+-r ai_engine/requirements.txt

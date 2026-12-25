@@ -1,0 +1,267 @@
+{
+  "document_type": "administrative",
+  "source_name": "generated_administrative.pdf",
+  "extracted_text": "PROJECT-GENERATED FIXTURE\nNOT A PUBLIC DATASET\nADMINISTRATIVE DOCUMENT\nDocument category: Residence Certificate\nReference: ADM-7781\nDate: 2026-03-15\nIssuing organization: City Hall\nThis certificate confirms the registered address.",
+  "extracted_data": {
+    "document_category": "Residence Certificate",
+    "reference": "ADM-7781",
+    "date": "2026-03-15",
+    "issuing_organization": "City Hall",
+    "important_information": "This certificate confirms the registered address."
+  },
+  "document_analysis": {
+    "model": null,
+    "status": "not_run",
+    "detail": "LayoutLM and Donut were not executed.",
+    "layoutlm": {
+      "status": "unavailable",
+      "executed": false,
+      "reason": "transformers is not installed; weights are absent; download is not authorized: a HEAD request on 2026-12-07 reported Content-Length 453093832 for microsoft/layoutlm-base-uncased pytorch_model.bin, which is above 50 MB, so the file was not downloaded; Installed torch build is 2.13.0+cpu. No CUDA wheel is installed and no NVIDIA GPU run was started.",
+      "command": "pip install transformers\nhuggingface-cli download microsoft/layoutlm-base-uncased --local-dir F:\\idp-models\\layoutlm",
+      "weights_dir": null,
+      "ram": {
+        "free_bytes": 2618429440,
+        "total_bytes": 16802689024,
+        "free_gb": 2.44,
+        "total_gb": 15.65
+      },
+      "torch": "2.13.0+cpu",
+      "model_id": "microsoft/layoutlm-base-uncased"
+    },
+    "donut": {
+      "status": "unavailable",
+      "executed": false,
+      "reason": "transformers is not installed; weights are absent; download is not authorized: a HEAD request on 2026-12-07 reported Content-Length 809168699 for naver-clova-ix/donut-base pytorch_model.bin, which is above 50 MB, so the file was not downloaded; Installed torch build is 2.13.0+cpu. No CUDA wheel is installed and no NVIDIA GPU run was started.",
+      "command": "pip install transformers\nhuggingface-cli download naver-clova-ix/donut-base --local-dir F:\\idp-models\\donut",
+      "weights_dir": null,
+      "ram": {
+        "free_bytes": 2622844928,
+        "total_bytes": 16802689024,
+        "free_gb": 2.44,
+        "total_gb": 15.65
+      },
+      "torch": "2.13.0+cpu",
+      "model_id": "naver-clova-ix/donut-base"
+    }
+  },
+  "processing_status": "partial",
+  "errors": [],
+  "ocr": {
+    "engine": "easyocr",
+    "page_count": 1,
+    "full_text": "PROJECT-GENERATED FIXTURE\nNOT A PUBLIC DATASET\nADMINISTRATIVE DOCUMENT\nDocument category: Residence Certificate\nReference: ADM-7781\nDate: 2026-03-15\nIssuing organization: City Hall\nThis certificate confirms the registered address.",
+    "pages": [
+      {
+        "page_number": 1,
+        "width": 1272,
+        "height": 1800,
+        "lines": [
+          {
+            "text": "PROJECT-GENERATED FIXTURE",
+            "confidence": 0.9068408039738277,
+            "bbox": [
+              [
+                100.0,
+                112.0
+              ],
+              [
+                849.0,
+                112.0
+              ],
+              [
+                849.0,
+                164.0
+              ],
+              [
+                100.0,
+                164.0
+              ]
+            ]
+          },
+          {
+            "text": "NOT A PUBLIC DATASET",
+            "confidence": 0.7578655107033068,
+            "bbox": [
+              [
+                100.0,
+                188.0
+              ],
+              [
+                662.0,
+                188.0
+              ],
+              [
+                662.0,
+                240.0
+              ],
+              [
+                100.0,
+                240.0
+              ]
+            ]
+          },
+          {
+            "text": "ADMINISTRATIVE DOCUMENT",
+            "confidence": 0.7234835513594103,
+            "bbox": [
+              [
+                102.0,
+                266.0
+              ],
+              [
+                786.0,
+                266.0
+              ],
+              [
+                786.0,
+                316.0
+              ],
+              [
+                102.0,
+                316.0
+              ]
+            ]
+          },
+          {
+            "text": "Document category: Residence Certificate",
+            "confidence": 0.7327995393312816,
+            "bbox": [
+              [
+                99.0,
+                353.0
+              ],
+              [
+                750.0,
+                353.0
+              ],
+              [
+                750.0,
+                402.0
+              ],
+              [
+                99.0,
+                402.0
+              ]
+            ]
+          },
+          {
+            "text": "Reference: ADM-7781",
+            "confidence": 0.9121422901558712,
+            "bbox": [
+              [
+                101.0,
+                431.0
+              ],
+              [
+                443.0,
+                431.0
+              ],
+              [
+                443.0,
+                469.0
+              ],
+              [
+                101.0,
+                469.0
+              ]
+            ]
+          },
+          {
+            "text": "Date: 2026-03-15",
+            "confidence": 0.9466616448254527,
+            "bbox": [
+              [
+                100.0,
+                508.0
+              ],
+              [
+                373.0,
+                508.0
+              ],
+              [
+                373.0,
+                549.0
+              ],
+              [
+                100.0,
+                549.0
+              ]
+            ]
+          },
+          {
+            "text": "Issuing organization: City Hall",
+            "confidence": 0.7638453525260508,
+            "bbox": [
+              [
+                96.0,
+                577.0
+              ],
+              [
+                560.0,
+                577.0
+              ],
+              [
+                560.0,
+                632.0
+              ],
+              [
+                96.0,
+                632.0
+              ]
+            ]
+          },
+          {
+            "text": "This certificate confirms the registered address.",
+            "confidence": 0.7445899726720105,
+            "bbox": [
+              [
+                101.0,
+                661.0
+              ],
+              [
+                823.0,
+                661.0
+              ],
+              [
+                823.0,
+                705.0
+              ],
+              [
+                101.0,
+                705.0
+              ]
+            ]
+          }
+        ],
+        "text": "PROJECT-GENERATED FIXTURE\nNOT A PUBLIC DATASET\nADMINISTRATIVE DOCUMENT\nDocument category: Residence Certificate\nReference: ADM-7781\nDate: 2026-03-15\nIssuing organization: City Hall\nThis certificate confirms the registered address.",
+        "mean_confidence": 0.8110285831934014
+      }
+    ],
+    "errors": []
+  },
+  "raw_llm_output": "{\n  \"document_category\": \"Residence Certificate\",\n  \"reference\": \"ADM-7781\",\n  \"date\": \"2026-03-15\",\n  \"issuing_organization\": \"City Hall\",\n  \"important_information\": \"This certificate confirms the registered address.\"\n}",
+  "classification": {
+    "source": "qwen2.5:1.5b",
+    "model": "qwen2.5:1.5b",
+    "document_type": "administrative",
+    "raw_llm_output": "{\"document_type\": \"administrative\"}"
+  },
+  "unexecuted_components": [
+    {
+      "name": "paddleocr",
+      "status": "unavailable",
+      "executed": false,
+      "detail": "PaddleOCR is not installed. The interface is ready and no text was generated."
+    },
+    {
+      "name": "tesseract",
+      "status": "unavailable",
+      "executed": false,
+      "detail": "Tesseract binary was not found on PATH or in the usual Windows install paths. The binary was not installed and the engine was not executed."
+    }
+  ],
+  "ocr_comparison": {
+    "status": "not_run",
+    "detail": "PaddleOCR and Tesseract were not executed, so no engine comparison was produced."
+  }
+}

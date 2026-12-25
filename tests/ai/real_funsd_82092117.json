@@ -1,0 +1,1243 @@
+{
+  "document_type": "invoice",
+  "source_name": "82092117.png",
+  "extracted_text": "P j1\n'otu {L\n307\nK !0\n36\nAn_\nE1\nAttornoy Gonorsi\nDatty D Mtontgomery\nCOMIDEMTLAL AACAMILE\n[RANNuS IONCOWRSET\nTaXno. (610+64n\nTo.\nGyu\nLAuam\nIanNbeR'\nProv NUMaex: QIJAJ\nDATE:\nLle }\nALMDER OFFAGEMCLUDLG € OVER SHIET:\nSEDERTHONE NUndBERI\nmbxkEaA #uuuilleu\nSeuAL F STRCCTONS:\nYol DO NQLRLLTMLAYQf THLFACLSPROFERLY.\nELLIM (QJLACLILNDER\n4JwMSJOSu\nCOIL\nTxLs A0LcR 6 #rtrd OALTXD# #[0 Rea Gnty T0\n#m4m8 AuLsd AD#t CMal eonuton It *MNT D\nASD IONnt 1oy Dnocuni MD1l Ntuknn 4% V\ncmaxtlu\nJXe\nCae4\n1e\n8at\nTthrl\n4tid\nDainul\n3\n25\n0 #ren\n7 UI\nT\nIOtrd\nCttt\nAaor\n5\nCera Tcrr / Diueaet\ncoltil I~\n4Xr\nDia\nO enl7",
+  "extracted_data": {
+    "supplier": "Gonorsi",
+    "invoice_number": null,
+    "invoice_date": null,
+    "due_date": null,
+    "total_before_tax": null,
+    "tax_amount": null,
+    "total_including_tax": null,
+    "currency": null
+  },
+  "document_analysis": {
+    "model": null,
+    "status": "not_run",
+    "detail": "LayoutLM and Donut were not executed.",
+    "layoutlm": {
+      "status": "unavailable",
+      "executed": false,
+      "reason": "transformers is not installed; weights are absent; download is not authorized: a HEAD request on 2026-12-07 reported Content-Length 453093832 for microsoft/layoutlm-base-uncased pytorch_model.bin, which is above 50 MB, so the file was not downloaded; Installed torch build is 2.13.0+cpu. No CUDA wheel is installed and no NVIDIA GPU run was started.",
+      "command": "pip install transformers\nhuggingface-cli download microsoft/layoutlm-base-uncased --local-dir F:\\idp-models\\layoutlm",
+      "weights_dir": null,
+      "ram": {
+        "free_bytes": 3357954048,
+        "total_bytes": 16802689024,
+        "free_gb": 3.13,
+        "total_gb": 15.65
+      },
+      "torch": "2.13.0+cpu",
+      "model_id": "microsoft/layoutlm-base-uncased"
+    },
+    "donut": {
+      "status": "unavailable",
+      "executed": false,
+      "reason": "transformers is not installed; weights are absent; download is not authorized: a HEAD request on 2026-12-07 reported Content-Length 809168699 for naver-clova-ix/donut-base pytorch_model.bin, which is above 50 MB, so the file was not downloaded; Installed torch build is 2.13.0+cpu. No CUDA wheel is installed and no NVIDIA GPU run was started.",
+      "command": "pip install transformers\nhuggingface-cli download naver-clova-ix/donut-base --local-dir F:\\idp-models\\donut",
+      "weights_dir": null,
+      "ram": {
+        "free_bytes": 3350740992,
+        "total_bytes": 16802689024,
+        "free_gb": 3.12,
+        "total_gb": 15.65
+      },
+      "torch": "2.13.0+cpu",
+      "model_id": "naver-clova-ix/donut-base"
+    }
+  },
+  "processing_status": "partial",
+  "errors": [
+    "Discarded invoice_number because '123456789' is not present in the OCR text.",
+    "Discarded invoice_date because '2023-01-01' is not present in the OCR text.",
+    "Discarded due_date because '2023-02-01' is not present in the OCR text.",
+    "Discarded currency because 'USD' is not present in the OCR text."
+  ],
+  "ocr": {
+    "engine": "easyocr",
+    "page_count": 1,
+    "full_text": "P j1\n'otu {L\n307\nK !0\n36\nAn_\nE1\nAttornoy Gonorsi\nDatty D Mtontgomery\nCOMIDEMTLAL AACAMILE\n[RANNuS IONCOWRSET\nTaXno. (610+64n\nTo.\nGyu\nLAuam\nIanNbeR'\nProv NUMaex: QIJAJ\nDATE:\nLle }\nALMDER OFFAGEMCLUDLG € OVER SHIET:\nSEDERTHONE NUndBERI\nmbxkEaA #uuuilleu\nSeuAL F STRCCTONS:\nYol DO NQLRLLTMLAYQf THLFACLSPROFERLY.\nELLIM (QJLACLILNDER\n4JwMSJOSu\nCOIL\nTxLs A0LcR 6 #rtrd OALTXD# #[0 Rea Gnty T0\n#m4m8 AuLsd AD#t CMal eonuton It *MNT D\nASD IONnt 1oy Dnocuni MD1l Ntuknn 4% V\ncmaxtlu\nJXe\nCae4\n1e\n8at\nTthrl\n4tid\nDainul\n3\n25\n0 #ren\n7 UI\nT\nIOtrd\nCttt\nAaor\n5\nCera Tcrr / Diueaet\ncoltil I~\n4Xr\nDia\nO enl7",
+    "pages": [
+      {
+        "page_number": 1,
+        "width": 754,
+        "height": 1000,
+        "lines": [
+          {
+            "text": "P j1",
+            "confidence": 0.05557422712445259,
+            "bbox": [
+              [
+                563.0,
+                83.0
+              ],
+              [
+                591.0,
+                83.0
+              ],
+              [
+                591.0,
+                99.0
+              ],
+              [
+                563.0,
+                99.0
+              ]
+            ]
+          },
+          {
+            "text": "'otu {L",
+            "confidence": 0.047751753008697835,
+            "bbox": [
+              [
+                167.0,
+                85.0
+              ],
+              [
+                301.0,
+                85.0
+              ],
+              [
+                301.0,
+                101.0
+              ],
+              [
+                167.0,
+                101.0
+              ]
+            ]
+          },
+          {
+            "text": "307",
+            "confidence": 0.22928473580083888,
+            "bbox": [
+              [
+                323.0,
+                85.0
+              ],
+              [
+                355.0,
+                85.0
+              ],
+              [
+                355.0,
+                99.0
+              ],
+              [
+                323.0,
+                99.0
+              ]
+            ]
+          },
+          {
+            "text": "K !0",
+            "confidence": 0.0936010479927063,
+            "bbox": [
+              [
+                419.0,
+                85.0
+              ],
+              [
+                461.0,
+                85.0
+              ],
+              [
+                461.0,
+                101.0
+              ],
+              [
+                419.0,
+                101.0
+              ]
+            ]
+          },
+          {
+            "text": "36",
+            "confidence": 0.18527251052541607,
+            "bbox": [
+              [
+                501.0,
+                85.0
+              ],
+              [
+                537.0,
+                85.0
+              ],
+              [
+                537.0,
+                99.0
+              ],
+              [
+                501.0,
+                99.0
+              ]
+            ]
+          },
+          {
+            "text": "An_",
+            "confidence": 0.3033012226806965,
+            "bbox": [
+              [
+                103.0,
+                87.0
+              ],
+              [
+                127.0,
+                87.0
+              ],
+              [
+                127.0,
+                101.0
+              ],
+              [
+                103.0,
+                101.0
+              ]
+            ]
+          },
+          {
+            "text": "E1",
+            "confidence": 0.08736334481653496,
+            "bbox": [
+              [
+                135.0,
+                87.0
+              ],
+              [
+                161.0,
+                87.0
+              ],
+              [
+                161.0,
+                101.0
+              ],
+              [
+                135.0,
+                101.0
+              ]
+            ]
+          },
+          {
+            "text": "Attornoy Gonorsi",
+            "confidence": 0.24628717643849174,
+            "bbox": [
+              [
+                148.0,
+                151.0
+              ],
+              [
+                279.0,
+                151.0
+              ],
+              [
+                279.0,
+                171.0
+              ],
+              [
+                148.0,
+                171.0
+              ]
+            ]
+          },
+          {
+            "text": "Datty D Mtontgomery",
+            "confidence": 0.20530193122783869,
+            "bbox": [
+              [
+                144.0,
+                168.0
+              ],
+              [
+                308.0,
+                168.0
+              ],
+              [
+                308.0,
+                193.0
+              ],
+              [
+                144.0,
+                193.0
+              ]
+            ]
+          },
+          {
+            "text": "COMIDEMTLAL AACAMILE",
+            "confidence": 0.1051600459713287,
+            "bbox": [
+              [
+                273.0,
+                251.0
+              ],
+              [
+                459.0,
+                251.0
+              ],
+              [
+                459.0,
+                267.0
+              ],
+              [
+                273.0,
+                267.0
+              ]
+            ]
+          },
+          {
+            "text": "[RANNuS IONCOWRSET",
+            "confidence": 0.006036614534897708,
+            "bbox": [
+              [
+                265.0,
+                267.0
+              ],
+              [
+                467.0,
+                267.0
+              ],
+              [
+                467.0,
+                283.0
+              ],
+              [
+                265.0,
+                283.0
+              ]
+            ]
+          },
+          {
+            "text": "TaXno. (610+64n",
+            "confidence": 0.02324837008357905,
+            "bbox": [
+              [
+                295.0,
+                297.0
+              ],
+              [
+                437.0,
+                297.0
+              ],
+              [
+                437.0,
+                315.0
+              ],
+              [
+                295.0,
+                315.0
+              ]
+            ]
+          },
+          {
+            "text": "To.",
+            "confidence": 0.21809607690036237,
+            "bbox": [
+              [
+                103.0,
+                347.0
+              ],
+              [
+                131.0,
+                347.0
+              ],
+              [
+                131.0,
+                361.0
+              ],
+              [
+                103.0,
+                361.0
+              ]
+            ]
+          },
+          {
+            "text": "Gyu",
+            "confidence": 0.1272372103179407,
+            "bbox": [
+              [
+                145.0,
+                347.0
+              ],
+              [
+                237.0,
+                347.0
+              ],
+              [
+                237.0,
+                361.0
+              ],
+              [
+                145.0,
+                361.0
+              ]
+            ]
+          },
+          {
+            "text": "LAuam",
+            "confidence": 0.16754283070402784,
+            "bbox": [
+              [
+                223.0,
+                376.0
+              ],
+              [
+                311.0,
+                376.0
+              ],
+              [
+                311.0,
+                392.0
+              ],
+              [
+                223.0,
+                392.0
+              ]
+            ]
+          },
+          {
+            "text": "IanNbeR'",
+            "confidence": 0.004812086739535542,
+            "bbox": [
+              [
+                103.0,
+                377.0
+              ],
+              [
+                203.0,
+                377.0
+              ],
+              [
+                203.0,
+                393.0
+              ],
+              [
+                103.0,
+                393.0
+              ]
+            ]
+          },
+          {
+            "text": "Prov NUMaex: QIJAJ",
+            "confidence": 0.04080074230998975,
+            "bbox": [
+              [
+                383.0,
+                377.0
+              ],
+              [
+                593.0,
+                377.0
+              ],
+              [
+                593.0,
+                395.0
+              ],
+              [
+                383.0,
+                395.0
+              ]
+            ]
+          },
+          {
+            "text": "DATE:",
+            "confidence": 0.862580343702683,
+            "bbox": [
+              [
+                103.0,
+                409.0
+              ],
+              [
+                149.0,
+                409.0
+              ],
+              [
+                149.0,
+                425.0
+              ],
+              [
+                103.0,
+                425.0
+              ]
+            ]
+          },
+          {
+            "text": "Lle }",
+            "confidence": 0.08305399334005172,
+            "bbox": [
+              [
+                185.0,
+                409.0
+              ],
+              [
+                237.0,
+                409.0
+              ],
+              [
+                237.0,
+                425.0
+              ],
+              [
+                185.0,
+                425.0
+              ]
+            ]
+          },
+          {
+            "text": "ALMDER OFFAGEMCLUDLG € OVER SHIET:",
+            "confidence": 0.1203439822789926,
+            "bbox": [
+              [
+                103.0,
+                439.0
+              ],
+              [
+                421.0,
+                439.0
+              ],
+              [
+                421.0,
+                457.0
+              ],
+              [
+                103.0,
+                457.0
+              ]
+            ]
+          },
+          {
+            "text": "SEDERTHONE NUndBERI",
+            "confidence": 0.04829867073865661,
+            "bbox": [
+              [
+                103.0,
+                473.0
+              ],
+              [
+                281.0,
+                473.0
+              ],
+              [
+                281.0,
+                489.0
+              ],
+              [
+                103.0,
+                489.0
+              ]
+            ]
+          },
+          {
+            "text": "mbxkEaA #uuuilleu",
+            "confidence": 0.00572642051413971,
+            "bbox": [
+              [
+                303.0,
+                473.0
+              ],
+              [
+                537.0,
+                473.0
+              ],
+              [
+                537.0,
+                489.0
+              ],
+              [
+                303.0,
+                489.0
+              ]
+            ]
+          },
+          {
+            "text": "SeuAL F STRCCTONS:",
+            "confidence": 0.05544858213893132,
+            "bbox": [
+              [
+                103.0,
+                503.0
+              ],
+              [
+                275.0,
+                503.0
+              ],
+              [
+                275.0,
+                519.0
+              ],
+              [
+                103.0,
+                519.0
+              ]
+            ]
+          },
+          {
+            "text": "Yol DO NQLRLLTMLAYQf THLFACLSPROFERLY.",
+            "confidence": 0.05871087169472194,
+            "bbox": [
+              [
+                189.0,
+                597.0
+              ],
+              [
+                557.0,
+                597.0
+              ],
+              [
+                557.0,
+                617.0
+              ],
+              [
+                189.0,
+                617.0
+              ]
+            ]
+          },
+          {
+            "text": "ELLIM (QJLACLILNDER",
+            "confidence": 0.06713896929370589,
+            "bbox": [
+              [
+                274.0,
+                614.0
+              ],
+              [
+                457.0,
+                614.0
+              ],
+              [
+                457.0,
+                634.0
+              ],
+              [
+                274.0,
+                634.0
+              ]
+            ]
+          },
+          {
+            "text": "4JwMSJOSu",
+            "confidence": 0.042823251954405346,
+            "bbox": [
+              [
+                290.0,
+                629.0
+              ],
+              [
+                441.0,
+                629.0
+              ],
+              [
+                441.0,
+                649.0
+              ],
+              [
+                290.0,
+                649.0
+              ]
+            ]
+          },
+          {
+            "text": "COIL",
+            "confidence": 0.1526402086019516,
+            "bbox": [
+              [
+                103.0,
+                693.0
+              ],
+              [
+                141.0,
+                693.0
+              ],
+              [
+                141.0,
+                707.0
+              ],
+              [
+                103.0,
+                707.0
+              ]
+            ]
+          },
+          {
+            "text": "TxLs A0LcR 6 #rtrd OALTXD# #[0 Rea Gnty T0",
+            "confidence": 9.167124056415978e-05,
+            "bbox": [
+              [
+                165.0,
+                693.0
+              ],
+              [
+                627.0,
+                693.0
+              ],
+              [
+                627.0,
+                707.0
+              ],
+              [
+                165.0,
+                707.0
+              ]
+            ]
+          },
+          {
+            "text": "#m4m8 AuLsd AD#t CMal eonuton It *MNT D",
+            "confidence": 0.000564601450729102,
+            "bbox": [
+              [
+                165.0,
+                707.0
+              ],
+              [
+                625.0,
+                707.0
+              ],
+              [
+                625.0,
+                721.0
+              ],
+              [
+                165.0,
+                721.0
+              ]
+            ]
+          },
+          {
+            "text": "ASD IONnt 1oy Dnocuni MD1l Ntuknn 4% V",
+            "confidence": 0.002351205838916433,
+            "bbox": [
+              [
+                255.0,
+                717.0
+              ],
+              [
+                611.0,
+                717.0
+              ],
+              [
+                611.0,
+                735.0
+              ],
+              [
+                255.0,
+                735.0
+              ]
+            ]
+          },
+          {
+            "text": "cmaxtlu",
+            "confidence": 0.2063837983934473,
+            "bbox": [
+              [
+                162.0,
+                718.0
+              ],
+              [
+                249.0,
+                718.0
+              ],
+              [
+                249.0,
+                736.0
+              ],
+              [
+                162.0,
+                736.0
+              ]
+            ]
+          },
+          {
+            "text": "JXe",
+            "confidence": 0.023903893401906032,
+            "bbox": [
+              [
+                195.0,
+                733.0
+              ],
+              [
+                251.0,
+                733.0
+              ],
+              [
+                251.0,
+                747.0
+              ],
+              [
+                195.0,
+                747.0
+              ]
+            ]
+          },
+          {
+            "text": "Cae4",
+            "confidence": 0.000585061265155673,
+            "bbox": [
+              [
+                277.0,
+                735.0
+              ],
+              [
+                349.0,
+                735.0
+              ],
+              [
+                349.0,
+                747.0
+              ],
+              [
+                277.0,
+                747.0
+              ]
+            ]
+          },
+          {
+            "text": "1e",
+            "confidence": 0.02064803571502632,
+            "bbox": [
+              [
+                481.0,
+                735.0
+              ],
+              [
+                505.0,
+                735.0
+              ],
+              [
+                505.0,
+                749.0
+              ],
+              [
+                481.0,
+                749.0
+              ]
+            ]
+          },
+          {
+            "text": "8at",
+            "confidence": 0.1704857024222597,
+            "bbox": [
+              [
+                561.0,
+                735.0
+              ],
+              [
+                601.0,
+                735.0
+              ],
+              [
+                601.0,
+                747.0
+              ],
+              [
+                561.0,
+                747.0
+              ]
+            ]
+          },
+          {
+            "text": "Tthrl",
+            "confidence": 0.008840649439723453,
+            "bbox": [
+              [
+                299.0,
+                749.0
+              ],
+              [
+                343.0,
+                749.0
+              ],
+              [
+                343.0,
+                761.0
+              ],
+              [
+                299.0,
+                761.0
+              ]
+            ]
+          },
+          {
+            "text": "4tid",
+            "confidence": 0.018132003024220467,
+            "bbox": [
+              [
+                386.0,
+                750.0
+              ],
+              [
+                412.0,
+                750.0
+              ],
+              [
+                412.0,
+                758.0
+              ],
+              [
+                386.0,
+                758.0
+              ]
+            ]
+          },
+          {
+            "text": "Dainul",
+            "confidence": 0.0004711753881778188,
+            "bbox": [
+              [
+                224.0,
+                762.0
+              ],
+              [
+                268.0,
+                762.0
+              ],
+              [
+                268.0,
+                770.0
+              ],
+              [
+                224.0,
+                770.0
+              ]
+            ]
+          },
+          {
+            "text": "3",
+            "confidence": 0.6488282826805722,
+            "bbox": [
+              [
+                630.0,
+                770.0
+              ],
+              [
+                654.0,
+                770.0
+              ],
+              [
+                654.0,
+                840.0
+              ],
+              [
+                630.0,
+                840.0
+              ]
+            ]
+          },
+          {
+            "text": "25",
+            "confidence": 0.0833518359467431,
+            "bbox": [
+              [
+                381.0,
+                773.0
+              ],
+              [
+                411.0,
+                773.0
+              ],
+              [
+                411.0,
+                787.0
+              ],
+              [
+                381.0,
+                787.0
+              ]
+            ]
+          },
+          {
+            "text": "0 #ren",
+            "confidence": 0.11458772343415237,
+            "bbox": [
+              [
+                291.0,
+                785.0
+              ],
+              [
+                347.0,
+                785.0
+              ],
+              [
+                347.0,
+                801.0
+              ],
+              [
+                291.0,
+                801.0
+              ]
+            ]
+          },
+          {
+            "text": "7 UI",
+            "confidence": 0.016250720247626305,
+            "bbox": [
+              [
+                401.0,
+                787.0
+              ],
+              [
+                443.0,
+                787.0
+              ],
+              [
+                443.0,
+                799.0
+              ],
+              [
+                401.0,
+                799.0
+              ]
+            ]
+          },
+          {
+            "text": "T",
+            "confidence": 0.6593448332369576,
+            "bbox": [
+              [
+                527.0,
+                787.0
+              ],
+              [
+                557.0,
+                787.0
+              ],
+              [
+                557.0,
+                801.0
+              ],
+              [
+                527.0,
+                801.0
+              ]
+            ]
+          },
+          {
+            "text": "IOtrd",
+            "confidence": 0.0017005277156005724,
+            "bbox": [
+              [
+                206.0,
+                790.0
+              ],
+              [
+                242.0,
+                790.0
+              ],
+              [
+                242.0,
+                798.0
+              ],
+              [
+                206.0,
+                798.0
+              ]
+            ]
+          },
+          {
+            "text": "Cttt",
+            "confidence": 0.00025866032228805125,
+            "bbox": [
+              [
+                478.0,
+                790.0
+              ],
+              [
+                514.0,
+                790.0
+              ],
+              [
+                514.0,
+                796.0
+              ],
+              [
+                478.0,
+                796.0
+              ]
+            ]
+          },
+          {
+            "text": "Aaor",
+            "confidence": 0.003678742330521345,
+            "bbox": [
+              [
+                196.0,
+                802.0
+              ],
+              [
+                218.0,
+                802.0
+              ],
+              [
+                218.0,
+                810.0
+              ],
+              [
+                196.0,
+                810.0
+              ]
+            ]
+          },
+          {
+            "text": "5",
+            "confidence": 0.281871013635282,
+            "bbox": [
+              [
+                631.0,
+                849.0
+              ],
+              [
+                651.0,
+                849.0
+              ],
+              [
+                651.0,
+                877.0
+              ],
+              [
+                631.0,
+                877.0
+              ]
+            ]
+          },
+          {
+            "text": "Cera Tcrr / Diueaet",
+            "confidence": 0.0030634569941139656,
+            "bbox": [
+              [
+                211.0,
+                889.0
+              ],
+              [
+                387.0,
+                889.0
+              ],
+              [
+                387.0,
+                903.0
+              ],
+              [
+                211.0,
+                903.0
+              ]
+            ]
+          },
+          {
+            "text": "coltil I~",
+            "confidence": 0.01983139367063473,
+            "bbox": [
+              [
+                393.0,
+                889.0
+              ],
+              [
+                473.0,
+                889.0
+              ],
+              [
+                473.0,
+                903.0
+              ],
+              [
+                393.0,
+                903.0
+              ]
+            ]
+          },
+          {
+            "text": "4Xr",
+            "confidence": 0.036830718279746044,
+            "bbox": [
+              [
+                477.0,
+                889.0
+              ],
+              [
+                539.0,
+                889.0
+              ],
+              [
+                539.0,
+                903.0
+              ],
+              [
+                477.0,
+                903.0
+              ]
+            ]
+          },
+          {
+            "text": "Dia",
+            "confidence": 0.03060633873919236,
+            "bbox": [
+              [
+                337.0,
+                903.0
+              ],
+              [
+                397.0,
+                903.0
+              ],
+              [
+                397.0,
+                917.0
+              ],
+              [
+                337.0,
+                917.0
+              ]
+            ]
+          },
+          {
+            "text": "O enl7",
+            "confidence": 0.0008029592966782482,
+            "bbox": [
+              [
+                333.0,
+                915.0
+              ],
+              [
+                421.0,
+                915.0
+              ],
+              [
+                421.0,
+                929.0
+              ],
+              [
+                333.0,
+                929.0
+              ]
+            ]
+          }
+        ],
+        "text": "P j1\n'otu {L\n307\nK !0\n36\nAn_\nE1\nAttornoy Gonorsi\nDatty D Mtontgomery\nCOMIDEMTLAL AACAMILE\n[RANNuS IONCOWRSET\nTaXno. (610+64n\nTo.\nGyu\nLAuam\nIanNbeR'\nProv NUMaex: QIJAJ\nDATE:\nLle }\nALMDER OFFAGEMCLUDLG € OVER SHIET:\nSEDERTHONE NUndBERI\nmbxkEaA #uuuilleu\nSeuAL F STRCCTONS:\nYol DO NQLRLLTMLAYQf THLFACLSPROFERLY.\nELLIM (QJLACLILNDER\n4JwMSJOSu\nCOIL\nTxLs A0LcR 6 #rtrd OALTXD# #[0 Rea Gnty T0\n#m4m8 AuLsd AD#t CMal eonuton It *MNT D\nASD IONnt 1oy Dnocuni MD1l Ntuknn 4% V\ncmaxtlu\nJXe\nCae4\n1e\n8at\nTthrl\n4tid\nDainul\n3\n25\n0 #ren\n7 UI\nT\nIOtrd\nCttt\nAaor\n5\nCera Tcrr / Diueaet\ncoltil I~\n4Xr\nDia\nO enl7",
+        "mean_confidence": 0.11532504279895786
+      }
+    ],
+    "errors": []
+  },
+  "raw_llm_output": "{\n  \"supplier\": \"Gonorsi\",\n  \"invoice_number\": \"123456789\",\n  \"invoice_date\": \"2023-01-01\",\n  \"due_date\": \"2023-02-01\",\n  \"total_before_tax\": null,\n  \"tax_amount\": null,\n  \"total_including_tax\": null,\n  \"currency\": \"USD\"\n}",
+  "classification": {
+    "source": "qwen2.5:1.5b",
+    "model": "qwen2.5:1.5b",
+    "document_type": "invoice",
+    "raw_llm_output": "{\"document_type\": \"invoice\"}"
+  },
+  "unexecuted_components": [
+    {
+      "name": "paddleocr",
+      "status": "unavailable",
+      "executed": false,
+      "detail": "PaddleOCR is not installed. The interface is ready and no text was generated."
+    },
+    {
+      "name": "tesseract",
+      "status": "unavailable",
+      "executed": false,
+      "detail": "Tesseract binary was not found on PATH or in the usual Windows install paths. The binary was not installed and the engine was not executed."
+    }
+  ],
+  "ocr_comparison": {
+    "status": "not_run",
+    "detail": "PaddleOCR and Tesseract were not executed, so no engine comparison was produced."
+  }
+}

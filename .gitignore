@@ -1,0 +1,49 @@
+# Secrets and local environment
+.env
+backend/.env
+frontend/.env
+backend/.jwt_secret
+*.pem
+n8n-owner.secret
+var/opt/n8n-owner.secret
+
+# Local databases, caches, runtimes, models, downloads
+var/
+.idp-cache/
+.pytest_cache/
+backend/.pytest_cache/
+**/__pycache__/
+*.py[cod]
+*.log
+.venv/
+venv/
+ENV/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Storage of uploaded, archived, and processed documents
+backend/storage/
+
+# Tooling traces and local editor folders
+.cursor/
+.idea/
+.vscode/
+
+# Large local datasets and training dumps
+datasets/
+ai_engine/datasets/
+
+# Model weights
+*.safetensors
+*.gguf
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.joblib
+
+# OS
+Thumbs.db
+Desktop.ini

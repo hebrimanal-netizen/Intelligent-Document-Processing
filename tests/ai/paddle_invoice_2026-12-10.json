@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-10",
+  "executed": true,
+  "engine": "paddleocr",
+  "paddleocr_version": "2.8.1",
+  "paddlepaddle_version": "2.6.2",
+  "lang": "en",
+  "ocr_version": "PP-OCRv4",
+  "use_gpu": false,
+  "use_angle_cls": false,
+  "enable_mkldnn": false,
+  "source_image": "C:\\Users\\info\\Intelligent-Document-Processing\\tests\\ai\\fixtures\\sample_invoice_rendered.png",
+  "source_name": "sample_invoice_rendered.png",
+  "model_dirs": {
+    "det": "F:\\idp-models\\paddleocr\\det\\en_PP-OCRv3_det_infer",
+    "rec": "F:\\idp-models\\paddleocr\\rec\\en_PP-OCRv4_rec_infer",
+    "cls": "F:\\idp-models\\paddleocr\\cls\\ch_ppocr_mobile_v2.0_cls_infer"
+  },
+  "started_utc": "2026-12-10T19:57:21.982404+00:00",
+  "available_physical_bytes_before_import": 4093947904,
+  "available_physical_bytes_after_ocr": 3794939904,
+  "line_count": 8,
+  "lines": [
+    {
+      "text": "INVOICE",
+      "confidence": 0.9981120228767395,
+      "bbox": [
+        [
+          161.0,
+          148.0
+        ],
+        [
+          415.0,
+          148.0
+        ],
+        [
+          415.0,
+          203.0
+        ],
+        [
+          161.0,
+          203.0
+        ]
+      ]
+    },
+    {
+      "text": "Supplier: ACME SA",
+      "confidence": 0.9880621433258057,
+      "bbox": [
+        [
+          157.0,
+          273.0
+        ],
+        [
+          508.0,
+          271.0
+        ],
+        [
+          508.0,
+          312.0
+        ],
+        [
+          158.0,
+          314.0
+        ]
+      ]
+    },
+    {
+      "text": "Invoice number: FAC-001",
+      "confidence": 0.9989015460014343,
+      "bbox": [
+        [
+          157.0,
+          378.0
+        ],
+        [
+          610.0,
+          376.0
+        ],
+        [
+          610.0,
+          415.0
+        ],
+        [
+          158.0,
+          417.0
+        ]
+      ]
+    },
+    {
+      "text": "Invoice date: 2026-12-05",
+      "confidence": 0.9866402745246887,
+      "bbox": [
+        [
+          159.0,
+          489.0
+        ],
+        [
+          600.0,
+          489.0
+        ],
+        [
+          600.0,
+          523.0
+        ],
+        [
+          159.0,
+          523.0
+        ]
+      ]
+    },
+    {
+      "text": "Total before tax: 10000",
+      "confidence": 0.9982589483261108,
+      "bbox": [
+        [
+          159.0,
+          593.0
+        ],
+        [
+          571.0,
+          593.0
+        ],
+        [
+          571.0,
+          632.0
+        ],
+        [
+          159.0,
+          632.0
+        ]
+      ]
+    },
+    {
+      "text": "Tax amount: 2000",
+      "confidence": 0.9844417572021484,
+      "bbox": [
+        [
+          158.0,
+          700.0
+        ],
+        [
+          482.0,
+          700.0
+        ],
+        [
+          482.0,
+          739.0
+        ],
+        [
+          158.0,
+          739.0
+        ]
+      ]
+    },
+    {
+      "text": "Total including tax: 12000",
+      "confidence": 0.9997094869613647,
+      "bbox": [
+        [
+          159.0,
+          807.0
+        ],
+        [
+          614.0,
+          807.0
+        ],
+        [
+          614.0,
+          846.0
+        ],
+        [
+          159.0,
+          846.0
+        ]
+      ]
+    },
+    {
+      "text": "Currency: EUR",
+      "confidence": 0.9986101984977722,
+      "bbox": [
+        [
+          158.0,
+          910.0
+        ],
+        [
+          431.0,
+          915.0
+        ],
+        [
+          431.0,
+          956.0
+        ],
+        [
+          157.0,
+          951.0
+        ]
+      ]
+    }
+  ],
+  "full_text": "INVOICE\nSupplier: ACME SA\nInvoice number: FAC-001\nInvoice date: 2026-12-05\nTotal before tax: 10000\nTax amount: 2000\nTotal including tax: 12000\nCurrency: EUR",
+  "easyocr_reference": {
+    "source_json": "tests/ai/real_invoice_png.json",
+    "engine": "easyocr",
+    "full_text": "INVOICE\nSupplier: ACME SA\nInvoice number: FAC-001\nInvoice date: 2026-12-05\nTotal before tax: 10000\nTax amount: 2000\nTotal including tax: 12000\nCurrency: EUR",
+    "rerun": false
+  },
+  "comparison": {
+    "exact_match": true,
+    "paddle_lines": [
+      "INVOICE",
+      "Supplier: ACME SA",
+      "Invoice number: FAC-001",
+      "Invoice date: 2026-12-05",
+      "Total before tax: 10000",
+      "Tax amount: 2000",
+      "Total including tax: 12000",
+      "Currency: EUR"
+    ],
+    "easyocr_lines": [
+      "INVOICE",
+      "Supplier: ACME SA",
+      "Invoice number: FAC-001",
+      "Invoice date: 2026-12-05",
+      "Total before tax: 10000",
+      "Tax amount: 2000",
+      "Total including tax: 12000",
+      "Currency: EUR"
+    ],
+    "same_line_multiset": true
+  },
+  "default_engine_unchanged": "easyocr"
+}

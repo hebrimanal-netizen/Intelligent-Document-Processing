@@ -1,0 +1,26 @@
+{
+  "tesseract_cmd": "F:\\Tesseract-OCR\\tesseract.exe",
+  "pytesseract": "0.3.13",
+  "samples": [
+    {
+      "name": "english_invoice",
+      "source": "C:\\Users\\info\\Intelligent-Document-Processing\\tests\\ai\\fixtures\\sample_invoice.pdf",
+      "tesseract_lang": "eng",
+      "tesseract_text": "INVOICE\n\nSupplier: ACME SA\nInvoice number: FAC-001\nInvoice date: 2026-12-05\nTotal before tax: 10000\nTax amount: 2000\n\nTotal including tax: 12000\n\nCurrency: EUR\n",
+      "easyocr_languages": [
+        "en"
+      ],
+      "easyocr_text": "INVOICE\nSupplier: ACME SA\nInvoice number: FAC-001\nInvoice date: 2026-12-05\nTotal before tax: 10000\nTax amount: 2000\nTotal including tax: 12000\nCurrency: EUR"
+    },
+    {
+      "name": "french_note",
+      "source": "C:\\Users\\info\\Intelligent-Document-Processing\\tests\\ai\\fixtures\\generated_french_note.pdf",
+      "tesseract_lang": "fra",
+      "tesseract_text": "PROJECT-GENERATED FIXTURE\nNOT A PUBLIC DATASET\n\nNOTE FRANÇAISE\n\nClient: Société Générale\n\nDate: 2026-12-07\n\nMontant: 1234,50 EUR\n\nObjet: réception du matériel déjà livré.\n",
+      "easyocr_languages": [
+        "fr"
+      ],
+      "easyocr_text": "PROJECT-GENERATED FIXTURE\nNOT A PUBLIC DATASET\nNOTE FRANÇAISE\nClient: Société Générale\nDate: 2026-12-07\nMontant: 1234,50 EUR\nObjet: réception du matériel déjà livré."
+    }
+  ]
+}

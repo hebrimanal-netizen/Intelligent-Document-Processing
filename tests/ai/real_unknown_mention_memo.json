@@ -1,0 +1,177 @@
+{
+  "document_type": "unknown",
+  "source_name": "mention_only_memo.pdf",
+  "extracted_text": "PROJECT-GENERATED FIXTURE\nInternal memo\nThis memo mentions factures, contrats and formulaires\nIt is not a bill.",
+  "extracted_data": {},
+  "document_analysis": {
+    "model": null,
+    "status": "not_run",
+    "detail": "LayoutLM and Donut were not executed.",
+    "layoutlm": {
+      "status": "unavailable",
+      "executed": false,
+      "reason": "transformers is not installed; weights are absent; download is not authorized: a HEAD request on 2026-12-07 reported Content-Length 453093832 for microsoft/layoutlm-base-uncased pytorch_model.bin, which is above 50 MB, so the file was not downloaded; Installed torch build is 2.13.0+cpu. No CUDA wheel is installed and no NVIDIA GPU run was started.",
+      "command": "pip install transformers\nhuggingface-cli download microsoft/layoutlm-base-uncased --local-dir F:\\idp-models\\layoutlm",
+      "weights_dir": null,
+      "ram": {
+        "free_bytes": 2848133120,
+        "total_bytes": 16802689024,
+        "free_gb": 2.65,
+        "total_gb": 15.65
+      },
+      "torch": "2.13.0+cpu",
+      "model_id": "microsoft/layoutlm-base-uncased"
+    },
+    "donut": {
+      "status": "unavailable",
+      "executed": false,
+      "reason": "transformers is not installed; weights are absent; download is not authorized: a HEAD request on 2026-12-07 reported Content-Length 809168699 for naver-clova-ix/donut-base pytorch_model.bin, which is above 50 MB, so the file was not downloaded; Installed torch build is 2.13.0+cpu. No CUDA wheel is installed and no NVIDIA GPU run was started.",
+      "command": "pip install transformers\nhuggingface-cli download naver-clova-ix/donut-base --local-dir F:\\idp-models\\donut",
+      "weights_dir": null,
+      "ram": {
+        "free_bytes": 2848776192,
+        "total_bytes": 16802689024,
+        "free_gb": 2.65,
+        "total_gb": 15.65
+      },
+      "torch": "2.13.0+cpu",
+      "model_id": "naver-clova-ix/donut-base"
+    }
+  },
+  "processing_status": "partial",
+  "errors": [
+    "There is no invoice heading. A mention of factures or invoices is not an invoice. document_type was set to unknown."
+  ],
+  "ocr": {
+    "engine": "easyocr",
+    "page_count": 1,
+    "full_text": "PROJECT-GENERATED FIXTURE\nInternal memo\nThis memo mentions factures, contrats and formulaires\nIt is not a bill.",
+    "pages": [
+      {
+        "page_number": 1,
+        "width": 1272,
+        "height": 1800,
+        "lines": [
+          {
+            "text": "PROJECT-GENERATED FIXTURE",
+            "confidence": 0.9216148115252737,
+            "bbox": [
+              [
+                100.0,
+                112.0
+              ],
+              [
+                849.0,
+                112.0
+              ],
+              [
+                849.0,
+                164.0
+              ],
+              [
+                100.0,
+                164.0
+              ]
+            ]
+          },
+          {
+            "text": "Internal memo",
+            "confidence": 0.9980602526591584,
+            "bbox": [
+              [
+                99.0,
+                193.0
+              ],
+              [
+                407.0,
+                193.0
+              ],
+              [
+                407.0,
+                237.0
+              ],
+              [
+                99.0,
+                237.0
+              ]
+            ]
+          },
+          {
+            "text": "This memo mentions factures, contrats and formulaires",
+            "confidence": 0.7223745828521522,
+            "bbox": [
+              [
+                98.0,
+                264.0
+              ],
+              [
+                1254.0,
+                264.0
+              ],
+              [
+                1254.0,
+                320.0
+              ],
+              [
+                98.0,
+                320.0
+              ]
+            ]
+          },
+          {
+            "text": "It is not a bill.",
+            "confidence": 0.6470840328268389,
+            "bbox": [
+              [
+                99.0,
+                355.0
+              ],
+              [
+                305.0,
+                355.0
+              ],
+              [
+                305.0,
+                393.0
+              ],
+              [
+                99.0,
+                393.0
+              ]
+            ]
+          }
+        ],
+        "text": "PROJECT-GENERATED FIXTURE\nInternal memo\nThis memo mentions factures, contrats and formulaires\nIt is not a bill.",
+        "mean_confidence": 0.8222834199658559
+      }
+    ],
+    "errors": []
+  },
+  "raw_llm_output": "{\"document_type\": \"contract\"}",
+  "classification": {
+    "source": "qwen2.5:1.5b",
+    "model": "qwen2.5:1.5b",
+    "document_type": "contract",
+    "raw_llm_output": "{\"document_type\": \"contract\"}",
+    "final_document_type": "unknown"
+  },
+  "field_evidence": {},
+  "unexecuted_components": [
+    {
+      "name": "paddleocr",
+      "status": "unavailable",
+      "executed": false,
+      "detail": "PaddleOCR is not installed. The interface is ready and no text was generated."
+    },
+    {
+      "name": "tesseract",
+      "status": "unavailable",
+      "executed": false,
+      "detail": "Tesseract binary was not found on PATH or in the usual Windows install paths. The binary was not installed and the engine was not executed."
+    }
+  ],
+  "ocr_comparison": {
+    "status": "not_run",
+    "detail": "PaddleOCR and Tesseract were not executed, so no engine comparison was produced."
+  }
+}

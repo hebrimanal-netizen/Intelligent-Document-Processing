@@ -1,0 +1,67 @@
+{
+  "computed": true,
+  "scope": "named official testing_data subset",
+  "full_dataset_computed": false,
+  "full_dataset_reason": "Full-dataset OCR and LLM scores were not computed.",
+  "subset": [
+    "82092117.png",
+    "82200067_0069.png",
+    "82250337_0338.png",
+    "82251504.png",
+    "82252956_2958.png"
+  ],
+  "files": [
+    {
+      "split": "testing_data",
+      "filename": "82092117.png",
+      "reference_words": 223,
+      "hypothesis_words": 105,
+      "cer": 0.80817843866171,
+      "wer": 0.9865470852017937,
+      "reference_text": "-5087 P. ADMIN. OFFICE Fax: -466 Dec '98 :46 01 ATT. GEN. 614 10 17 Attorney General D. Montgomery Betty CONFIDENTIAL FACSIMILE TRANSMISSION COVER SHEET NO. 466- FAX (614) 5087 Baroody TO: George FAX NUMBER: (336) 335- 7392 PHONE (336) 7363 NUMBER: 335- /10 DATE: 12 /98 NUMBER OF INCLUDING COVER SHEET: PAGES 3 SENDER NUMBER: Flynn Eric /PHONE Brown/ (614) 466- 8980 June for SPECIAL INSTRUCTIONS: NOT OF THE PAGES IF YOU DO RECEIVE ANY PROPERLY, SENDER PLEASE CONTACT AS SOON POSSIBLE AS NOTE: THIS MESSAGE ONLY INDIVIDUAL IS FOR THE USE OF THE OR ENTITY INTENDED TO WHOM INFORMATION THAT IT IS ADDRESSED AND MAY CONTAIN IS PRIVILEGED. CONFIDENTIAL, UNDER AND EXEMPT FROM DISCLOSURE APPLICABLE LAW. the If reader this the of message is intended recipient of the employee responsible delivering not or agent for the message the intended recipient, hereby notified that distribution, to you are any dissemination, of this in is copying, conveying communication strictly prohibited. If you have or any manner comunication received this in please notify immediately by telephone the error, and return 82092117 us message U. original to at the address below via the S. Postal Service. Thank for us you your cooperation. State 43215 -3428 Tower / 30 East Broad Street/ Columbus, Ohio Office www ag state oh us Equal An Opportunity Employer Primed an",
+      "hypothesis_text": "P j1\n'otu {L\n307\nK !0\n36\nAn_\nE1\nAttornoy Gonorsi\nDatty D Mtontgomery\nCOMIDEMTLAL AACAMILE\n[RANNuS IONCOWRSET\nTaXno. (610+64n\nTo.\nGyu\nLAuam\nIanNbeR'\nProv NUMaex: QIJAJ\nDATE:\nLle }\nALMDER OFFAGEMCLUDLG € OVER SHIET:\nSEDERTHONE NUndBERI\nmbxkEaA #uuuilleu\nSeuAL F STRCCTONS:\nYol DO NQLRLLTMLAYQf THLFACLSPROFERLY.\nELLIM (QJLACLILNDER\n4JwMSJOSu\nCOIL\nTxLs A0LcR 6 #rtrd OALTXD# #[0 Rea Gnty T0\n#m4m8 AuLsd AD#t CMal eonuton It *MNT D\nASD IONnt 1oy Dnocuni MD1l Ntuknn 4% V\ncmaxtlu\nJXe\nCae4\n1e\n8at\nTthrl\n4tid\nDainul\n3\n25\n0 #ren\n7 UI\nT\nIOtrd\nCttt\nAaor\n5\nCera Tcrr / Diueaet\ncoltil I~\n4Xr\nDia\nO enl7"
+    },
+    {
+      "split": "testing_data",
+      "filename": "82200067_0069.png",
+      "reference_words": 167,
+      "hypothesis_words": 60,
+      "cer": 0.8922155688622755,
+      "wer": 0.9940119760479041,
+      "reference_text": "09/ 17/ 97 10: 55 603 841 LORILLARD PTLD ☑ 1898 001 TO: Sparrow K. A. FROM: T. MAY D. Blachly 12 AUG 4 JUN 23 SEP 15 x SUBJECT: GOLD MENTHOL ULTRA PROGRESS OLD LIGHTS & LIGHTS 100'S REPORT REGION: (ONLY IF PARTIAL REGION CONTINUE WITH DIVISION SCOPE) (S) DIVISION: DIVISION: DIVISION: # Portland 6 7 # REPS: Seattle South REPS: REPS: Seattle DIVISION: Boise # 2. 5 DIVISION: North 4 # REPS: 5 Eugene # REPS: DIVISION: # REPS: DIVISION: Helena 4 WITHIN THE REGION DIRECT AND CHAINS HEADQUARTERED ACCOUNTS OLD LIGHTS 100'S (15 + STORES) STOCKING NO MENTHOL OR LIGHTS GOLD ULTRA NO. OF OF NO. NAME OF NAME OF STORES ACCOUNT STORES ACCOUNT VOLUME VOLUME 105 Seattle / 5 225 Texaco 27 Texaco Portland 61 / 3 Maid 20 / 2 15 -O Clover Dari 125 5 Mart / 31 Zip Trip 106 4 / 18 / 19 77 1 Maverick 7 600 / 20 Astro Gas 82200067 Page 1 3 Pages of",
+      "hypothesis_text": "40\n71n\nLAllus\n010\n0\nBIt\n44y\n'ov\nTD\nFnehuiala\nevinauumlDn\nMhCI\nA1ca\nCatn i# JcontaL Mith r tilcie Grtu\nCt\nDniot\nFr\nLer\nOion\nF47\nFaeon\ncaran\nRra\nEila\nDot\nDl *\nIr\n4X\n0no\nMhid\n4t\n74\nLatt\nAcCO NTSAn C1ns HiADQuANTUALDHANTrroC\ntinc\"\n3toceg  ood Goid Mintho ixite On ULTrA Uqits ico $\nMcrisi\n019\n1\nPatt\nPtd|"
+    },
+    {
+      "split": "testing_data",
+      "filename": "82250337_0338.png",
+      "reference_words": 214,
+      "hypothesis_words": 102,
+      "cer": 0.8798798798798799,
+      "wer": 0.9953271028037384,
+      "reference_text": "INTRODUCTION COMPETITIVE PRODUCT REPORT PROGRESS B&W TO: MANUFACTURER: Sam Zolot BRAND: Kool Waterfall FROM: D. J. Landro OF PACKINGS: All Packings DATE: TYPE 2- Dec- 97 Oct. Dec. Jan. Nov. X REPORTING PERIODS: wisconsin Divisions MARKET GEOGRAPHY: 621 627 TEST and (Indicate Distributor's Cost Per Carton) PRICE POINT: FULLS $ P/ V $ INVOLVEMENT: SALES FORCE has been busy it it again Sales force is that they may crew- work They have worked distribution, and reported crew- All POS \"B\" clean inventory. is being converted to Kool. old backs promoting style to up INTRO DEALS INVOLVEMENT: DISTRIBUTORS ACCEPTANCE INTRO TERMS obtaining distribution. All accounts appear the packaging. It not problem All accounts have new was a new distribution of have 100% new packings. to ACCEPTANCE/ CHAINS MERCHANDISING: old following on the \"packaging\". has just This been problem. New packaging is not a MERCHANDISING: INDEPENDENTS ACCEPTANCE/ consolidated in retail 40 and promoted select locations at Very well received. The packs peing are off $4 00 off cartons. 82250337 ADVERTISING EFFECTIVENESS O. S.: OF P. replaced They effectively all old POS. New \"B\" Kool has all POS. have The theme replaced previous also design. \"B\" Kool appears billboards door signage, hour signs, poster mats, clocks have the new on and llinois. in PAGE OF 1 2",
+      "hypothesis_text": "conpltitive Product NtroducTiON\nEOoKESS REPQRI\n0\nOnKnunr\n4 Lotel\n0i\nMAAud\n12\nWtCM\nTPaCJ \"\n4r\n1\nUL\n0'\nRiatyeurer\nLJLL\n47y\nGloeat\nFea talla\n1at\ncav\nCaaan\n(he\nV9 Ie\nKVCL\nMrormntn\ntauiUly\n~\n0773053\n44\nLOC\nGle le\n4i\n4*\nE\nO\nAnclinto Ilavaininodnl\"molvet\nKan\nosuio5\nDni2\nGeJu4l\nPrt= ear5\nIil\nFn\nDan\n3407\n'ene~i\nMl4utnnnore@\nCrao\nF\n3a\n67\"\nLZ4\nOE\n841\nJeC\n(Be\n\"olthoentd. AccleiaN Lavadilnden2\nLutan\nLeinoot\n241ol4454 refeta4\nF4\nIou\n4\n4J\nKet\nI50\n1\n04\nLuiguvI44O\n4ta\n0a8\n[4g Or eer LIe\n00e4402\nLaa\neL\"\nDiiL\nFEtE\nDadan\nOml\nceotnt\nTe\ntxL7\n0 1\nDac["
+    },
+    {
+      "split": "testing_data",
+      "filename": "82251504.png",
+      "reference_words": 222,
+      "hypothesis_words": 100,
+      "cer": 0.7915726109857035,
+      "wer": 0.9954954954954955,
+      "reference_text": "0002/ 813 0683 GREENSBOR 003 11: 03 384 LORILLARD TAMPA 11/05/97 Retail Progress Excel Report Submission for: Distribution by/ to: July 31 to 1st DM RSM of Month 29 August : R. W. Caldarella RSM R 10th W. C. to September 30 S. cc: D. O. October Mills From: B. 31 X Kent November 28 Area: December 30 5 Region: 17 Acceptance/ Response: is retailers What the response to Lorillard's Excel Merchandising plan? Chains: This program been has successful date with to chains \"Flex where our Payment\". The was not place. where \"Flex chains the Payment\" using were system have been we The P. O. not las successful. S. P- of requirements the 1 Plan Oil is Companies difficult with to obtain. Independents: P. Additional V. merchandising is being quickly, secured Additional 17 monies have assisted Region fighting PM Exclusives RJR in and PM/ co-existence situations. Evaluation/ Hardware Effectiveness: the Comment on assembly of displays and application of shields: displays The are easily Some assembled and durable. questions have raised been conceming the inability be to flush with the and/ against the register. counter or well As the to this Bar ability place the Back if or the settlement as through goes Pemanent Advertising Evaluation/ Effectiveness/ P- Acceptance: 1/ (P- 5 & C 5 Only: Plans Not at time available this 82251504",
+      "hypothesis_text": "3610}\n3;\n080}\nM_4_\nOJDTUA\nI\nRotuil Excol Progross Report\n4o1\n27052\n4\n7a ,\ncI\"/\n604n\nTo;\nEMCihu\nRsn6rmc\nStdd >0\nJ05\nFiort\n{eto J:\nNOBAD\nRrt >\nCratt P\nNo\nMegon _\nAccedrnnce rasdodtt Yit: & 0rx #2itoctit %\n~lente Ext4\nMathrr* 0040?\nChatct j# [qnanalre) MOEladlle Kncr#tanor\"es\n2ri#MaEfLiAKa\nDadcltanantlit; T Eu Eutert\n#npEnl xulae4L\nIEASmLielu mALEC\nnhA Careiatntasl\nIndoaendeotz:\nGJey matttLnhtturns\nL Iatre atalRaa LLntle; BMlEuante: IREHLBBB\n#tnnnlan\nWtetataLyaluato Ettacuyenesr  Coctnort 0n1 /*7 J2sctbly 8679ym8\"\n4583 0fte'\nKinntdti Eaukrdulk\nSazaatni\"anract\n2xtin Mamomineht nuLntJbala Ti\nMnahfu th ##i#itoutroal\nEennancot Adxertura Eveluantfsctvenei Accenbence BLps60\nPen: Oolr:\nEWLIW2\n:\n8"
+    },
+    {
+      "split": "testing_data",
+      "filename": "82252956_2958.png",
+      "reference_words": 113,
+      "hypothesis_words": 75,
+      "cer": 0.8425787106446777,
+      "wer": 0.9823008849557522,
+      "reference_text": "SUBMISSION DATE A. Sparrow K. TO: Landro AUG 4 D. J. MAY 12 FROM: SEP 15 JUN 23 GOLD LIGHTS MENTHOL & ULTRA LIGHTS 100'S SUBJECT: PROGRESS REPORT OLD GEOGRAPHY REGION: REGION PARTIAL CONTINUE SCOPE) WITH (ONLY IF DIVISION (S) DIVISION: DIVISION NAME: Milw. # REP South NAME: 7 DIVISION North DIVISION Milw. DIVISION REP NAME: NAME: # 7 NAME: # REPS DIVISION DIVISION NAME: DISTRIBUTION CHAINS HEADQUARTERED WITHIN THE ACCOUNTS AND REGION DIRECT STORES) OLD GOLD MENTHOL ULTRA STOCKING NO LIGHTS (15 LIGHTS OR 100'S + NO. OF IND/LOR OF NO. IND/LOR OF NAME NAME STORES OF ACCOUNT ACCOUNT TORES VOLUME VOLUME 144/14 Walgreen Drug 93 82252956 Pages 3 Page1 of OLOGOLD.XLS",
+      "hypothesis_text": "{4nr\nLtor\nFfiju\nWy\nJ0\n20\nJJY\nI00 I>\nJHUTCT\nI6OWWENPOL Je\"\nWIRLC IQUiAHECU\nReskt\nj\nPARTN\nTconc lmhcidows *ora\nDnyOM:\nMromiuu-\nUSzn\nCMSC\"MVE\nRfP\nI#onilt\nAm 1t\nDVACNNVE\nREi\n0 NDUC4MV!\nTnu\n4li\n\"R0-TQ-\nCirect AccojvTS AvJCUNSMEAOCUARTERED WITMitie REGK\nS-Cres) STOCKLYG NO CLC Golc Mvnil LichTS 0r ULTRA Ligis IjOS\n(15\nRoior\nKo6\nWntor\n10567\n#orc $\nKoie\n\"urlcrecco T\nAa 6accu]\na0i\nZelrt\"\npJ\n4#\nektn\n1\nPizte\n723\nFD ic  44 F"
+    }
+  ],
+  "subset_cer_mean": 0.8428850418068494,
+  "subset_wer_mean": 0.9907365089009368
+}

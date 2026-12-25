@@ -1,0 +1,27 @@
+{
+  "root": "C:\\Users\\info\\Intelligent-Document-Processing\\datasets\\forms\\funsd",
+  "counts": {
+    "training_data": {
+      "images": 149,
+      "annotations": 149
+    },
+    "testing_data": {
+      "images": 50,
+      "annotations": 50
+    }
+  },
+  "shared_stems": [],
+  "duplicate_image_groups": [],
+  "empty_word_entities": 0,
+  "bad_word_boxes": 0,
+  "word_count": 31485,
+  "entity_labels": {
+    "other": 1214,
+    "question": 4343,
+    "answer": 3623,
+    "header": 563
+  },
+  "validation_directory_present": false,
+  "issues_sample": [],
+  "issue_count": 0
+}

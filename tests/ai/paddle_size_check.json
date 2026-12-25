@@ -1,0 +1,31 @@
+{
+  "checked_on": "2026-12-07",
+  "installed": false,
+  "executed": false,
+  "decision": "not_installed",
+  "pip_download_dry_run": {
+    "command": "python -m pip download paddlepaddle paddleocr --dry-run --python-version 311 --platform win_amd64 --implementation cp --abi cp311 --only-binary=:all:",
+    "pip_version": "24.0",
+    "exit_code": 2,
+    "result": "no such option: --dry-run"
+  },
+  "pypi_json": {
+    "paddlepaddle_version": "3.3.1",
+    "paddlepaddle_cp311_win_amd64_bytes": 104785835,
+    "paddlepaddle_filename": "paddlepaddle-3.3.1-cp311-cp311-win_amd64.whl",
+    "paddleocr_version": "3.8.0",
+    "paddleocr_py3_none_any_bytes": 147595
+  },
+  "pip_install_dry_run": {
+    "command": "python -m pip install --dry-run --only-binary=:all: paddlepaddle paddleocr",
+    "exit_code": 0,
+    "observed_download_line": "Downloading paddlepaddle-3.3.1-cp311-cp311-win_amd64.whl (104.8 MB)",
+    "other_large_lines": [
+      "Downloading numpy-2.3.5-cp311-cp311-win_amd64.whl (13.1 MB)",
+      "Downloading opencv_contrib_python-4.10.0.84-cp37-abi3-win_amd64.whl (45.5 MB)",
+      "Downloading modelscope-1.40.3-py3-none-any.whl (6.1 MB)"
+    ],
+    "would_install_tail": "Would install ... paddleocr-3.8.0 paddlepaddle-3.3.1 paddlex-3.8.0 ...",
+    "note": "pip still fetched wheels into F:\\pip-cache. Those cache files were deleted. importlib did not find paddle or paddleocr afterwards."
+  }
+}
